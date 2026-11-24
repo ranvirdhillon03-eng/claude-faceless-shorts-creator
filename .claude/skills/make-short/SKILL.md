@@ -80,18 +80,19 @@ captions clear of UI zones · loop frame ≈ frame 0. Fix, re-render frames, onl
 node scripts/render-all.mjs ShortNName --scale=1     # -> remotion/out/ShortNName.mp4
 ```
 
-## Stage 4 — voice (ElevenLabs, word-exact captions)
+## Stage 4 — voice (FREE local Kokoro by default, word-exact captions)
 
 ```
 python tools/gen_voice.py --beats shorts/short-N-<niche>/beats.json \
-    --voice TX3LPaxmHKxFdv7VOQHJ --emit-ts remotion/src/shots/short-N/vo.gen.ts
+    --speed 1.1 --emit-ts remotion/src/shots/short-N/vo.gen.ts
 ```
 - Per-line TTS with `/with-timestamps` → REAL per-word times (tempo-scaled, global) written
   into beats.json AND `vo.gen.ts`. The shot imports `{ VO } from './vo.gen'` — captions then
   highlight on the exact spoken word. Never estimate when a voice track exists.
 - Clips are cached by text-hash: rewriting one line only re-bills that line.
-- Voice: the examples use ElevenLabs premade "Liam" (`TX3LPaxmHKxFdv7VOQHJ`); swap in any voice
-  (including your own clone) with the `--voice` flag + regen.
+- Voice: default engine is Kokoro (free, local) with `am_michael`; other voices via `--voice`
+  (bm_george, af_heart, ...). ElevenLabs only on explicit request: `--engine elevenlabs
+  --voice TX3LPaxmHKxFdv7VOQHJ`.
 - Then re-render the composition (captions retimed) and mux:
   `ffmpeg -i remotion/out/<Id>.mp4 -i shorts/.../voice/voice.wav -map 0:v -map 1:a -c:v copy
    -c:a aac -b:a 192k -t 42 remotion/out/<Id>-voiced.mp4`
@@ -99,7 +100,8 @@ python tools/gen_voice.py --beats shorts/short-N-<niche>/beats.json \
 ## Stage 5 — SFX (the suggest-sfx machinery, shorts flavor)
 
 Read `brand.md` §7 + `media/library/sfx/catalog.json`. Library-first; add generic recipes to
-`palette.json` + `python tools/gen_sfx.py` only for genuine misses. Author
+`palette.json` + `python tools/gen_sfx.py` only for genuine misses AND only if the user
+agreed to paid ElevenLabs — otherwise pick the closest library clip. Author
 `shorts/short-N-<niche>/sfx-plan.json` (preview = the -voiced.mp4, out = output/short-N-sfx.mp4).
 
 Shorts taste adaptations: **diegetic action sounds are the content** (piece thocks, digit

@@ -9,8 +9,8 @@ right skill is picked automatically from the request:
 | "make an AI video short", "blue-man video" | `/make-ai-short` | a fal video model (locked recurring character) | `ai-shorts/<series>/` |
 | "vox style / documentary / explainer short" | `/make-vox` | layered paper-collage (AI images + cutouts) | `vox-shorts/vox-N-<topic>/` |
 
-All three share the same backbone: a `beats.json` contract, ElevenLabs voice with word-exact
-captions (`gen_voice.py`), frame-by-frame QA at phone scale, library-first SFX (`/suggest-sfx`),
+All three share the same backbone: a `beats.json` contract, FREE local Kokoro voice (default; ElevenLabs optional) with
+word-exact captions (`gen_voice.py`), frame-by-frame QA at phone scale, library-first SFX (`/suggest-sfx`),
 optional music bed, seamless frame-0==last-frame loops, no CTA outros. TSX crash rules live in
 `/vidtsx-2d-generator`.
 
@@ -38,6 +38,15 @@ IDEAS.md          the TSX-shorts idea bank + niche ranking
 - **Python:** any Python 3.10+ — the core pipeline is stdlib-only. Only vox layer production
   needs extras: `pip install pillow rembg` (cutout.py) and `pip install playwright &&
   playwright install chromium` (capture_web.py). `ffmpeg`/`ffprobe` and `node`/`npx` on PATH.
+- **Voice is FREE by default:** `gen_voice.py` uses Kokoro-82M locally (`--engine kokoro`,
+  voices am_michael default, bm_george narrator, af_heart female; `--speed 1.1` suits shorts).
+  Needs the repo `.venv` (Python 3.12: torch CPU + kokoro + soundfile) and `espeak-ng`.
+  Setup: `uv venv -p 3.12 .venv && uv pip install -p .venv torch --index-url
+  https://download.pytorch.org/whl/cpu && uv pip install -p .venv kokoro soundfile`.
+  Kokoro has no German; English/es/fr/it/pt/hi/ja/zh only. Do NOT use ElevenLabs unless the
+  user asks. SFX/music: reuse `media/library/` only (gen_sfx/gen_music are ElevenLabs = paid).
+- **Sandboxed Chrome:** if renders fail to load fonts behind a proxy, set
+  `REMOTION_BROWSER_EXECUTABLE` to a proxy-aware Chrome wrapper (render-all/frames honor it).
 - **API keys** live in `.env` at the repo root (copy `.env.example`). Never commit `.env`.
   ELEVENLABS_API_KEY = voice/SFX/music · FAL_KEY = AI clips + images · GEMINI_API_KEY = images.
 - **Registry is generated:** after adding/renaming a shot, `cd remotion && npm run gen`

@@ -10,6 +10,8 @@ import { readFileSync, mkdirSync } from 'fs';
 import { fileURLToPath } from 'url';
 import path from 'path';
 
+// Optional: point Remotion at a specific Chrome (e.g. a proxy-aware wrapper in sandboxes).
+const browserExecutable = process.env.REMOTION_BROWSER_EXECUTABLE || null;
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const stillMode = args.includes('--still');
@@ -29,11 +31,11 @@ const serveUrl = await bundle({ entryPoint: path.join(root, 'src', 'index.ts'), 
 let n = 0;
 for (const shot of manifest) {
   if (onlyIds.length && !onlyIds.includes(shot.id)) continue;
-  const composition = await selectComposition({ serveUrl, id: shot.id });
+  const composition = await selectComposition({ serveUrl, id: shot.id, browserExecutable });
 
   if (stillMode) {
     const out = path.join(outDir, `${shot.id}.png`);
-    await renderStill({
+    await renderStill({ browserExecutable,
       serveUrl, composition, output: out, scale: SCALE, overwrite: true,
       frame: Math.floor(composition.durationInFrames * 0.6),
       imageFormat: shot.transparent ? 'png' : 'jpeg',
@@ -42,7 +44,7 @@ for (const shot of manifest) {
   } else {
     const transparent = !!shot.transparent;
     const out = path.join(outDir, `${shot.id}.${transparent ? 'mov' : 'mp4'}`);
-    await renderMedia({
+    await renderMedia({ browserExecutable,
       serveUrl, composition, outputLocation: out, scale: SCALE, overwrite: true,
       codec: transparent ? 'prores' : 'h264',
       proResProfile: transparent ? '4444' : undefined,
