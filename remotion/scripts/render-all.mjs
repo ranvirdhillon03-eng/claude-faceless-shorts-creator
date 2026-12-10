@@ -48,6 +48,7 @@ for (const shot of manifest) {
     const out = path.join(outDir, `${shot.id}.${transparent ? 'mov' : 'mp4'}`);
     await renderMedia({ browserExecutable, chromiumOptions,
       serveUrl, composition, outputLocation: out, scale: SCALE, overwrite: true,
+      concurrency: Number(process.env.RENDER_CONCURRENCY) || 4, // parallel browser tabs (Remotion default is half the cores)
       codec: transparent ? 'prores' : 'h264',
       proResProfile: transparent ? '4444' : undefined,
       pixelFormat: transparent ? 'yuva444p10le' : 'yuv420p',

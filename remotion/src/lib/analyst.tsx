@@ -77,12 +77,8 @@ export const Bg: React.FC<{ glow?: XY; accent?: string }> = ({ glow = [540, 700]
           background: `radial-gradient(700px 500px at ${900 + Math.sin(t * 0.4) * 60}px 1750px, ${accent}2a, transparent 70%)`,
         }}
       />
-      <svg width={1080} height={1920} style={{ position: 'absolute', opacity: 0.09, mixBlendMode: 'overlay' }}>
-        <filter id="grain">
-          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={Math.floor(t * 12) % 7} />
-        </filter>
-        <rect width="100%" height="100%" filter="url(#grain)" />
-      </svg>
+      {/* film grain: static pre-rendered noise (an SVG feTurbulence per frame is slow on CPU) */}
+      <Img src={staticFile('projects/short-15-psg-en/img/grain.png')} style={{ position: 'absolute', inset: 0, width: 1080, height: 1920, opacity: 0.06, mixBlendMode: 'overlay' }} />
     </AbsoluteFill>
   );
 };
