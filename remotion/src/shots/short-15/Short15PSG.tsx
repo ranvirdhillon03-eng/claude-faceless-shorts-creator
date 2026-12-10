@@ -7,7 +7,7 @@ import { VO } from './vo.gen';
 // How PSG got better without Mbappé — tactics explainer, graphics only.
 export const compositionConfig = {
   id: 'Short15PSG',
-  durationInSeconds: 90,
+  durationInSeconds: 90.1,
   fps: 30,
   width: 1080,
   height: 1920,

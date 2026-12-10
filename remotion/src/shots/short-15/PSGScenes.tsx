@@ -482,7 +482,7 @@ export const DembeleCard: React.FC<{ VO: Line[]; L: Layout }> = ({ VO, L }) => {
       </div>
       <Img
         src={staticFile(IMG('dembele-duo.png'))}
-        style={{ position: 'absolute', left: 300, top: top + (1 - prog(t, t0, t0 + 0.7)) * 80, height: L.host ? 820 : 1080, filter: 'drop-shadow(0 30px 60px rgba(0,0,0,.6))' }}
+        style={{ position: 'absolute', left: 440, top: top + (1 - prog(t, t0, t0 + 0.7)) * 80, height: L.host ? 800 : 1060, filter: 'drop-shadow(0 30px 60px rgba(0,0,0,.6))' }}
       />
       <Card t0={t0 + 0.2} t1={tGoals} x={70} y={top + 140} w={460} accent={C.cream}>
         <div style={{ fontSize: 30, fontWeight: 800, letterSpacing: 4, opacity: 0.7 }}>BEFORE</div>
@@ -592,8 +592,9 @@ export const Possession: React.FC<{ VO: Line[]; L: Layout }> = ({ VO, L }) => {
     [t0, { cx: 34, cy: 42, zoom: 0.78 }],
     [tVit, { cx: 34, cy: 30, zoom: 0.95 }],
     [tFB, { cx: 34, cy: 46, zoom: 0.8 }],
-    [t325 + 0.5, { cx: 34, cy: 50, zoom: 0.76 }],
-    [tF9, { cx: 36, cy: 66, zoom: 1.15 }],
+    [t325 + 0.5, { cx: 34, cy: 48, zoom: 0.74 }],
+    [tF9 - 0.2, { cx: 34, cy: 48, zoom: 0.74 }],
+    [tF9 + 0.5, { cx: 36, cy: 66, zoom: 1.15 }],
     [tWin, { cx: 36, cy: 66, zoom: 1.2 }],
   ]);
   const shapes = win(t, S(18) + 0.3, tVit, 0.3);
@@ -614,8 +615,8 @@ export const Possession: React.FC<{ VO: Line[]; L: Layout }> = ({ VO, L }) => {
         <ShapeLine pts={[B325.ruiz, B325.nev]} p={prog(t, t325 + 0.2, t325 + 0.7)} o={shapes325} color={C.gold} w={0.36} />
         <ShapeLine pts={[B325.lb, B325.lw, B325.dem, B325.rw, B325.rb]} p={prog(t, t325 + 0.4, t325 + 1.0)} o={shapes325} color={C.gold} w={0.36} />
         <ShapeLine pts={OPP_BLOCK.slice(1, 5)} p={prog(t, W(22, 'back'), W(22, 'back') + 0.5)} o={shapes325} color="#ffffff" w={0.3} />
-        <Tag at={[6, 23]} text="3" color={C.gold} o={shapes325} size={2.4} />
-        <Tag at={[14, 40]} text="2" color={C.gold} o={shapes325} size={2.4} />
+        <Tag at={[34, 15.5]} text="3" color={C.gold} o={shapes325} size={2.4} />
+        <Tag at={[34, 44.5]} text="2" color={C.gold} o={shapes325} size={2.4} />
         <Tag at={[34, 64.5]} text="5 v 4" color={C.red} o={shapes325} size={2.4} />
         {/* movement arrows */}
         <Arrow a={B433.vit} b={B325.vit} p={prog(t, tVit - 0.2, tVit + 0.5)} bend={3} color={C.gold} o={1 - prog(t, tFB, tFB + 0.4)} />
@@ -738,9 +739,9 @@ export const Payoff: React.FC<{ VO: Line[]; L: Layout; end: number }> = ({ VO, L
         src={staticFile(IMG('mbappe-duo.png'))}
         style={{
           position: 'absolute',
-          left: 520,
-          top: L.host ? 420 : 740,
-          height: L.host ? 760 : 980,
+          left: 560,
+          top: L.host ? 420 : 640,
+          height: L.host ? 700 : 860,
           opacity: win(t, tLast, end + 1, 0.5) * 0.9,
           filter: 'grayscale(1) brightness(0.8) drop-shadow(0 30px 60px rgba(0,0,0,.6))',
           transform: `translateX(${(1 - prog(t, tLast, tLast + 0.8)) * 120}px)`,

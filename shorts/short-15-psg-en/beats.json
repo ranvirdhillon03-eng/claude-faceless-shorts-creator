@@ -1,178 +1,1712 @@
 {
- "id": "short-15-psg-en",
- "title": "How PSG got better without Mbappé",
- "composition": "Short15PSG",
- "format": {
-  "width": 1080,
-  "height": 1920,
-  "fps": 30,
-  "durationSec": 109.7
- },
- "voicePlan": "chatterbox:default",
- "vo": [
-  {
-   "beat": "hook",
-   "text": "In 2024, PSG lost Kylian Mbappé.",
-   "start": 0.15
+  "id": "short-15-psg-en",
+  "title": "How PSG got better without Mbappé",
+  "composition": "Short15PSG",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 90.1
   },
-  {
-   "beat": "hook",
-   "text": "Everyone said they were finished.",
-   "start": 3.65
-  },
-  {
-   "beat": "hook",
-   "text": "Then they won the Champions League. Twice.",
-   "start": 7.15
-  },
-  {
-   "beat": "hook",
-   "text": "This is how Luis Enrique built a team that got better without its superstar.",
-   "start": 10.65,
-   "tts": "This is how Lewis Enrique built a team that got better without its superstar."
-  },
-  {
-   "beat": "press",
-   "text": "Part one. Without the ball.",
-   "start": 14.15
-  },
-  {
-   "beat": "press",
-   "text": "It starts before the opponent even touches it.",
-   "start": 17.65
-  },
-  {
-   "beat": "press",
-   "text": "At kick-off, Vitinha smashes the ball straight out of play, deep in the opponent's half.",
-   "start": 21.15,
-   "tts": "At kick-off, Vitinya smashes the ball straight out of play, deep in the opponent's half."
-  },
-  {
-   "beat": "press",
-   "text": "Sounds crazy. But now they have a throw-in by their own corner flag…",
-   "start": 24.65
-  },
-  {
-   "beat": "press",
-   "text": "…and PSG are already there. Waiting.",
-   "start": 28.15
-  },
-  {
-   "beat": "press",
-   "text": "That's the press. And it's led by the striker.",
-   "start": 31.65
-  },
-  {
-   "beat": "press",
-   "text": "Dembélé doesn't sprint straight at the defender. He curves his run…",
-   "start": 35.15,
-   "tts": "Dembeleh doesn't sprint straight at the defender. He curves his run!"
-  },
-  {
-   "beat": "press",
-   "text": "…so his body blocks the pass to the other centre-back.",
-   "start": 38.65
-  },
-  {
-   "beat": "press",
-   "text": "The ball can only go one way. Out wide.",
-   "start": 42.15
-  },
-  {
-   "beat": "press",
-   "text": "And that's the trap. The winger jumps. The full-back pushes up. Every short pass is locked.",
-   "start": 45.65
-  },
-  {
-   "beat": "press",
-   "text": "The touchline becomes an extra defender.",
-   "start": 49.15
-  },
-  {
-   "beat": "press",
-   "text": "Ball won. Thirty metres from goal.",
-   "start": 52.65
-  },
-  {
-   "beat": "press",
-   "text": "That's how Dembélé went from an inconsistent winger to 35 goals and the Ballon d'Or.",
-   "start": 56.15,
-   "tts": "That's how Dembeleh went from an inconsistent winger to thirty-five goals and the Ballon dor."
-  },
-  {
-   "beat": "ball",
-   "text": "Part two. With the ball.",
-   "start": 59.65
-  },
-  {
-   "beat": "ball",
-   "text": "On paper, it's a 4-3-3.",
-   "start": 63.15,
-   "tts": "On paper, it's a four, three, three."
-  },
-  {
-   "beat": "ball",
-   "text": "But watch Vitinha. He drops between the centre-backs. Now there are three at the back.",
-   "start": 66.65,
-   "tts": "But watch Vitinya. He drops between the centre-backs. Now there are three at the back."
-  },
-  {
-   "beat": "ball",
-   "text": "That frees both full-backs. Hakimi and Nuno Mendes fly forward like wingers.",
-   "start": 70.15
-  },
-  {
-   "beat": "ball",
-   "text": "And the wingers tuck inside, into the half-spaces.",
-   "start": 73.65
-  },
-  {
-   "beat": "ball",
-   "text": "3-2-5. Five players on the last line, against a back four.",
-   "start": 77.15,
-   "tts": "Three, two, five! Five players on the last line, against a back four."
-  },
-  {
-   "beat": "ball",
-   "text": "Someone is always free.",
-   "start": 80.65
-  },
-  {
-   "beat": "ball",
-   "text": "Then Dembélé drops deep as a false nine. Now the centre-back has a problem.",
-   "start": 84.15,
-   "tts": "Then Dembeleh drops deep as a false nine. Now the centre-back has a problem."
-  },
-  {
-   "beat": "ball",
-   "text": "Follow him, and there's a hole behind you. Stay, and he turns unmarked.",
-   "start": 87.65
-  },
-  {
-   "beat": "ball",
-   "text": "Either way, PSG win.",
-   "start": 91.15
-  },
-  {
-   "beat": "proof",
-   "text": "Champions League final, 2025. Inter Milan.",
-   "start": 94.65
-  },
-  {
-   "beat": "proof",
-   "text": "PSG won 5-0. The biggest winning margin in the history of the final.",
-   "start": 98.15,
-   "tts": "PSG won five, nil! The biggest winning margin in the history of the final."
-  },
-  {
-   "beat": "payoff",
-   "text": "No superstar. Eleven players who press together and attack together.",
-   "start": 101.65
-  },
-  {
-   "beat": "payoff",
-   "text": "That's why PSG got better without Mbappé.",
-   "start": 105.15
-  }
- ]
+  "voicePlan": "chatterbox:default",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "In 2024, PSG lost Kylian Mbappé.",
+      "start": 0.25,
+      "end": 3.08,
+      "words": [
+        {
+          "w": "In",
+          "start": 0.25,
+          "end": 0.33
+        },
+        {
+          "w": "2024,",
+          "start": 0.33,
+          "end": 0.97
+        },
+        {
+          "w": "PSG",
+          "start": 1.23,
+          "end": 1.73
+        },
+        {
+          "w": "lost",
+          "start": 1.73,
+          "end": 1.97
+        },
+        {
+          "w": "Kylian",
+          "start": 1.97,
+          "end": 2.47
+        },
+        {
+          "w": "Mbappé.",
+          "start": 2.47,
+          "end": 2.97
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "text": "Everyone said they were finished.",
+      "start": 3.26,
+      "end": 4.51,
+      "words": [
+        {
+          "w": "Everyone",
+          "start": 3.26,
+          "end": 3.52
+        },
+        {
+          "w": "said",
+          "start": 3.52,
+          "end": 3.74
+        },
+        {
+          "w": "they",
+          "start": 3.74,
+          "end": 3.92
+        },
+        {
+          "w": "were",
+          "start": 3.92,
+          "end": 4.04
+        },
+        {
+          "w": "finished.",
+          "start": 4.04,
+          "end": 4.26
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "text": "Then they won the Champions League. Twice.",
+      "start": 4.7,
+      "end": 6.73,
+      "words": [
+        {
+          "w": "Then",
+          "start": 4.7,
+          "end": 4.88
+        },
+        {
+          "w": "they",
+          "start": 4.88,
+          "end": 5.0
+        },
+        {
+          "w": "won",
+          "start": 5.0,
+          "end": 5.12
+        },
+        {
+          "w": "the",
+          "start": 5.12,
+          "end": 5.22
+        },
+        {
+          "w": "Champions",
+          "start": 5.22,
+          "end": 5.5
+        },
+        {
+          "w": "League.",
+          "start": 5.5,
+          "end": 5.88
+        },
+        {
+          "w": "Twice.",
+          "start": 6.12,
+          "end": 6.34
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "text": "This is how Luis Enrique built a team that got better without its superstar.",
+      "start": 6.91,
+      "tts": "This is how Lewis Enrique built a team that got better without its superstar.",
+      "end": 10.01,
+      "words": [
+        {
+          "w": "This",
+          "start": 6.91,
+          "end": 7.03
+        },
+        {
+          "w": "is",
+          "start": 7.03,
+          "end": 7.13
+        },
+        {
+          "w": "how",
+          "start": 7.13,
+          "end": 7.25
+        },
+        {
+          "w": "Luis",
+          "start": 7.25,
+          "end": 7.49
+        },
+        {
+          "w": "Enrique",
+          "start": 7.49,
+          "end": 7.85
+        },
+        {
+          "w": "built",
+          "start": 7.85,
+          "end": 8.13
+        },
+        {
+          "w": "a",
+          "start": 8.13,
+          "end": 8.25
+        },
+        {
+          "w": "team",
+          "start": 8.25,
+          "end": 8.43
+        },
+        {
+          "w": "that",
+          "start": 8.43,
+          "end": 8.57
+        },
+        {
+          "w": "got",
+          "start": 8.57,
+          "end": 8.71
+        },
+        {
+          "w": "better",
+          "start": 8.71,
+          "end": 8.95
+        },
+        {
+          "w": "without",
+          "start": 8.95,
+          "end": 9.21
+        },
+        {
+          "w": "its",
+          "start": 9.21,
+          "end": 9.37
+        },
+        {
+          "w": "superstar.",
+          "start": 9.37,
+          "end": 9.67
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "Part one. Without the ball.",
+      "start": 10.57,
+      "end": 12.19,
+      "words": [
+        {
+          "w": "Part",
+          "start": 10.57,
+          "end": 10.69
+        },
+        {
+          "w": "one.",
+          "start": 10.69,
+          "end": 10.97
+        },
+        {
+          "w": "Without",
+          "start": 11.29,
+          "end": 11.53
+        },
+        {
+          "w": "the",
+          "start": 11.53,
+          "end": 11.81
+        },
+        {
+          "w": "ball.",
+          "start": 11.81,
+          "end": 12.03
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "It starts before the opponent even touches it.",
+      "start": 12.38,
+      "end": 14.26,
+      "words": [
+        {
+          "w": "It",
+          "start": 12.38,
+          "end": 12.46
+        },
+        {
+          "w": "starts",
+          "start": 12.46,
+          "end": 12.7
+        },
+        {
+          "w": "before",
+          "start": 12.7,
+          "end": 12.98
+        },
+        {
+          "w": "the",
+          "start": 12.98,
+          "end": 13.16
+        },
+        {
+          "w": "opponent",
+          "start": 13.16,
+          "end": 13.44
+        },
+        {
+          "w": "even",
+          "start": 13.44,
+          "end": 13.66
+        },
+        {
+          "w": "touches",
+          "start": 13.66,
+          "end": 13.98
+        },
+        {
+          "w": "it.",
+          "start": 13.98,
+          "end": 14.18
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "At kick-off, Vitinha smashes the ball straight out of play, deep in the opponent's half.",
+      "start": 14.44,
+      "tts": "At kick-off, Vitinya smashes the ball straight out of play, deep in the opponent's half.",
+      "end": 17.91,
+      "words": [
+        {
+          "w": "At",
+          "start": 14.44,
+          "end": 14.54
+        },
+        {
+          "w": "kick-off,",
+          "start": 14.54,
+          "end": 14.98
+        },
+        {
+          "w": "Vitinha",
+          "start": 15.18,
+          "end": 15.54
+        },
+        {
+          "w": "smashes",
+          "start": 15.54,
+          "end": 16.08
+        },
+        {
+          "w": "the",
+          "start": 16.08,
+          "end": 16.24
+        },
+        {
+          "w": "ball",
+          "start": 16.24,
+          "end": 16.42
+        },
+        {
+          "w": "straight",
+          "start": 16.42,
+          "end": 16.68
+        },
+        {
+          "w": "out",
+          "start": 16.68,
+          "end": 16.86
+        },
+        {
+          "w": "of",
+          "start": 16.86,
+          "end": 16.96
+        },
+        {
+          "w": "play,",
+          "start": 16.96,
+          "end": 17.18
+        },
+        {
+          "w": "deep",
+          "start": 17.4,
+          "end": 17.56
+        },
+        {
+          "w": "in",
+          "start": 17.56,
+          "end": 17.72
+        },
+        {
+          "w": "the",
+          "start": 17.72,
+          "end": 17.8
+        },
+        {
+          "w": "opponent's",
+          "start": 17.8,
+          "end": 18.24
+        },
+        {
+          "w": "half.",
+          "start": 18.24,
+          "end": 18.36
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "Sounds crazy. But now they have a throw-in by their own corner flag…",
+      "start": 18.64,
+      "end": 22.09,
+      "words": [
+        {
+          "w": "Sounds",
+          "start": 18.64,
+          "end": 18.88
+        },
+        {
+          "w": "crazy.",
+          "start": 18.88,
+          "end": 19.38
+        },
+        {
+          "w": "But",
+          "start": 19.66,
+          "end": 19.9
+        },
+        {
+          "w": "now",
+          "start": 19.9,
+          "end": 20.12
+        },
+        {
+          "w": "they",
+          "start": 20.12,
+          "end": 20.26
+        },
+        {
+          "w": "have",
+          "start": 20.26,
+          "end": 20.4
+        },
+        {
+          "w": "a",
+          "start": 20.4,
+          "end": 20.5
+        },
+        {
+          "w": "throw-in",
+          "start": 20.5,
+          "end": 20.84
+        },
+        {
+          "w": "by",
+          "start": 20.84,
+          "end": 20.98
+        },
+        {
+          "w": "their",
+          "start": 20.98,
+          "end": 21.14
+        },
+        {
+          "w": "own",
+          "start": 21.14,
+          "end": 21.28
+        },
+        {
+          "w": "corner",
+          "start": 21.28,
+          "end": 21.54
+        },
+        {
+          "w": "flag…",
+          "start": 21.54,
+          "end": 21.8
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "…and PSG are already there. Waiting.",
+      "start": 22.23,
+      "end": 24.16,
+      "words": [
+        {
+          "w": "…and",
+          "start": 22.23,
+          "end": 22.31
+        },
+        {
+          "w": "PSG",
+          "start": 22.31,
+          "end": 22.75
+        },
+        {
+          "w": "are",
+          "start": 22.75,
+          "end": 22.85
+        },
+        {
+          "w": "already",
+          "start": 22.85,
+          "end": 23.17
+        },
+        {
+          "w": "there.",
+          "start": 23.17,
+          "end": 23.43
+        },
+        {
+          "w": "Waiting.",
+          "start": 23.43,
+          "end": 23.85
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "That's the press. And it's led by the striker.",
+      "start": 24.34,
+      "end": 26.6,
+      "words": [
+        {
+          "w": "That's",
+          "start": 24.34,
+          "end": 24.68
+        },
+        {
+          "w": "the",
+          "start": 24.68,
+          "end": 24.8
+        },
+        {
+          "w": "press.",
+          "start": 24.8,
+          "end": 25.06
+        },
+        {
+          "w": "And",
+          "start": 25.28,
+          "end": 25.48
+        },
+        {
+          "w": "it's",
+          "start": 25.48,
+          "end": 25.68
+        },
+        {
+          "w": "led",
+          "start": 25.68,
+          "end": 25.82
+        },
+        {
+          "w": "by",
+          "start": 25.82,
+          "end": 26.02
+        },
+        {
+          "w": "the",
+          "start": 26.02,
+          "end": 26.16
+        },
+        {
+          "w": "striker.",
+          "start": 26.16,
+          "end": 26.5
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "Dembélé doesn't sprint straight at the defender. He curves his run…",
+      "start": 26.79,
+      "tts": "Dembeleh doesn't sprint straight at the defender. He curves his run!",
+      "end": 29.57,
+      "words": [
+        {
+          "w": "Dembélé",
+          "start": 26.79,
+          "end": 27.09
+        },
+        {
+          "w": "doesn't",
+          "start": 27.09,
+          "end": 27.45
+        },
+        {
+          "w": "sprint",
+          "start": 27.45,
+          "end": 27.63
+        },
+        {
+          "w": "straight",
+          "start": 27.63,
+          "end": 27.93
+        },
+        {
+          "w": "at",
+          "start": 27.93,
+          "end": 28.11
+        },
+        {
+          "w": "the",
+          "start": 28.11,
+          "end": 28.16
+        },
+        {
+          "w": "defender.",
+          "start": 28.15,
+          "end": 28.49
+        },
+        {
+          "w": "He",
+          "start": 28.75,
+          "end": 28.83
+        },
+        {
+          "w": "curves",
+          "start": 28.83,
+          "end": 29.05
+        },
+        {
+          "w": "his",
+          "start": 29.05,
+          "end": 29.19
+        },
+        {
+          "w": "run…",
+          "start": 29.19,
+          "end": 29.39
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "…so his body blocks the pass to the other centre-back.",
+      "start": 29.65,
+      "end": 31.92,
+      "words": [
+        {
+          "w": "…so",
+          "start": 29.65,
+          "end": 29.75
+        },
+        {
+          "w": "his",
+          "start": 29.75,
+          "end": 29.87
+        },
+        {
+          "w": "body",
+          "start": 29.87,
+          "end": 30.15
+        },
+        {
+          "w": "blocks",
+          "start": 30.15,
+          "end": 30.41
+        },
+        {
+          "w": "the",
+          "start": 30.41,
+          "end": 30.61
+        },
+        {
+          "w": "pass",
+          "start": 30.61,
+          "end": 30.79
+        },
+        {
+          "w": "to",
+          "start": 30.79,
+          "end": 30.99
+        },
+        {
+          "w": "the",
+          "start": 30.99,
+          "end": 31.07
+        },
+        {
+          "w": "other",
+          "start": 31.07,
+          "end": 31.25
+        },
+        {
+          "w": "centre-back.",
+          "start": 31.25,
+          "end": 31.75
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "The ball can only go one way. Out wide.",
+      "start": 32.11,
+      "end": 34.15,
+      "words": [
+        {
+          "w": "The",
+          "start": 32.11,
+          "end": 32.19
+        },
+        {
+          "w": "ball",
+          "start": 32.19,
+          "end": 32.37
+        },
+        {
+          "w": "can",
+          "start": 32.37,
+          "end": 32.55
+        },
+        {
+          "w": "only",
+          "start": 32.55,
+          "end": 32.69
+        },
+        {
+          "w": "go",
+          "start": 32.69,
+          "end": 32.87
+        },
+        {
+          "w": "one",
+          "start": 32.87,
+          "end": 33.07
+        },
+        {
+          "w": "way.",
+          "start": 33.07,
+          "end": 33.35
+        },
+        {
+          "w": "Out",
+          "start": 33.53,
+          "end": 33.69
+        },
+        {
+          "w": "wide.",
+          "start": 33.69,
+          "end": 33.97
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "And that's the trap. The winger jumps. The full-back pushes up. Every short pass is locked.",
+      "start": 34.33,
+      "end": 37.8,
+      "words": [
+        {
+          "w": "And",
+          "start": 34.33,
+          "end": 34.43
+        },
+        {
+          "w": "that's",
+          "start": 34.43,
+          "end": 34.65
+        },
+        {
+          "w": "the",
+          "start": 34.65,
+          "end": 34.75
+        },
+        {
+          "w": "trap.",
+          "start": 34.75,
+          "end": 34.95
+        },
+        {
+          "w": "The",
+          "start": 35.33,
+          "end": 35.43
+        },
+        {
+          "w": "winger",
+          "start": 35.43,
+          "end": 35.67
+        },
+        {
+          "w": "jumps.",
+          "start": 35.67,
+          "end": 35.89
+        },
+        {
+          "w": "The",
+          "start": 36.23,
+          "end": 36.33
+        },
+        {
+          "w": "full-back",
+          "start": 36.33,
+          "end": 36.69
+        },
+        {
+          "w": "pushes",
+          "start": 36.69,
+          "end": 36.97
+        },
+        {
+          "w": "up.",
+          "start": 36.97,
+          "end": 37.21
+        },
+        {
+          "w": "Every",
+          "start": 37.45,
+          "end": 37.61
+        },
+        {
+          "w": "short",
+          "start": 37.61,
+          "end": 37.83
+        },
+        {
+          "w": "pass",
+          "start": 37.83,
+          "end": 38.09
+        },
+        {
+          "w": "is",
+          "start": 38.09,
+          "end": 38.31
+        },
+        {
+          "w": "locked.",
+          "start": 38.31,
+          "end": 38.57
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "The touchline becomes an extra defender.",
+      "start": 38.95,
+      "end": 40.75,
+      "words": [
+        {
+          "w": "The",
+          "start": 38.95,
+          "end": 39.01
+        },
+        {
+          "w": "touchline",
+          "start": 39.01,
+          "end": 39.45
+        },
+        {
+          "w": "becomes",
+          "start": 39.45,
+          "end": 39.73
+        },
+        {
+          "w": "an",
+          "start": 39.73,
+          "end": 39.93
+        },
+        {
+          "w": "extra",
+          "start": 39.93,
+          "end": 40.19
+        },
+        {
+          "w": "defender.",
+          "start": 40.19,
+          "end": 40.51
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "Ball won. Thirty metres from goal.",
+      "start": 40.93,
+      "end": 42.56,
+      "words": [
+        {
+          "w": "Ball",
+          "start": 40.93,
+          "end": 41.09
+        },
+        {
+          "w": "won.",
+          "start": 41.09,
+          "end": 41.403
+        },
+        {
+          "w": "Thirty",
+          "start": 41.403,
+          "end": 41.717
+        },
+        {
+          "w": "metres",
+          "start": 41.717,
+          "end": 42.03
+        },
+        {
+          "w": "from",
+          "start": 42.03,
+          "end": 42.23
+        },
+        {
+          "w": "goal.",
+          "start": 42.23,
+          "end": 42.43
+        }
+      ]
+    },
+    {
+      "beat": "press",
+      "text": "That's how Dembélé went from an inconsistent winger to 35 goals and the Ballon d'Or.",
+      "start": 42.74,
+      "tts": "That's how Dembeleh went from an inconsistent winger to thirty-five goals and the Ballon dor.",
+      "end": 46.2,
+      "words": [
+        {
+          "w": "That's",
+          "start": 42.74,
+          "end": 42.94
+        },
+        {
+          "w": "how",
+          "start": 42.94,
+          "end": 42.99
+        },
+        {
+          "w": "Dembélé",
+          "start": 42.98,
+          "end": 43.28
+        },
+        {
+          "w": "went",
+          "start": 43.28,
+          "end": 43.44
+        },
+        {
+          "w": "from",
+          "start": 43.44,
+          "end": 43.58
+        },
+        {
+          "w": "an",
+          "start": 43.58,
+          "end": 43.7
+        },
+        {
+          "w": "inconsistent",
+          "start": 43.7,
+          "end": 44.12
+        },
+        {
+          "w": "winger",
+          "start": 44.12,
+          "end": 44.46
+        },
+        {
+          "w": "to",
+          "start": 44.46,
+          "end": 44.62
+        },
+        {
+          "w": "35",
+          "start": 44.62,
+          "end": 45.02
+        },
+        {
+          "w": "goals",
+          "start": 45.02,
+          "end": 45.34
+        },
+        {
+          "w": "and",
+          "start": 45.34,
+          "end": 45.58
+        },
+        {
+          "w": "the",
+          "start": 45.58,
+          "end": 45.68
+        },
+        {
+          "w": "Ballon",
+          "start": 45.68,
+          "end": 45.96
+        },
+        {
+          "w": "d'Or.",
+          "start": 45.96,
+          "end": 46.16
+        }
+      ]
+    },
+    {
+      "beat": "ball",
+      "text": "Part two. With the ball.",
+      "start": 46.84,
+      "end": 48.28,
+      "words": [
+        {
+          "w": "Part",
+          "start": 46.84,
+          "end": 46.98
+        },
+        {
+          "w": "two.",
+          "start": 46.98,
+          "end": 47.3
+        },
+        {
+          "w": "With",
+          "start": 47.3,
+          "end": 47.74
+        },
+        {
+          "w": "the",
+          "start": 47.74,
+          "end": 47.9
+        },
+        {
+          "w": "ball.",
+          "start": 47.9,
+          "end": 48.12
+        }
+      ]
+    },
+    {
+      "beat": "ball",
+      "text": "On paper, it's a 4-3-3.",
+      "start": 48.46,
+      "tts": "On paper, it's a four, three, three.",
+      "end": 50.79,
+      "words": [
+        {
+          "w": "On",
+          "start": 48.46,
+          "end": 48.58
+        },
+        {
+          "w": "paper,",
+          "start": 48.58,
+          "end": 48.88
+        },
+        {
+          "w": "it's",
+          "start": 49.14,
+          "end": 49.36
+        },
+        {
+          "w": "a",
+          "start": 49.36,
+          "end": 49.42
+        },
+        {
+          "w": "4-3-3.",
+          "start": 49.42,
+          "end": 50.62
+        }
+      ]
+    },
+    {
+      "beat": "ball",
+      "text": "But watch Vitinha. He drops between the centre-backs. Now there are three at the back.",
+      "start": 50.98,
+      "tts": "But watch Vitinya. He drops between the centre-backs. Now there are three at the back.",
+      "end": 54.44,
+      "words": [
+        {
+          "w": "But",
+          "start": 50.98,
+          "end": 51.12
+        },
+        {
+          "w": "watch",
+          "start": 51.12,
+          "end": 51.34
+        },
+        {
+          "w": "Vitinha.",
+          "start": 51.34,
+          "end": 51.8
+        },
+        {
+          "w": "He",
+          "start": 52.0,
+          "end": 52.12
+        },
+        {
+          "w": "drops",
+          "start": 52.12,
+          "end": 52.3
+        },
+        {
+          "w": "between",
+          "start": 52.3,
+          "end": 52.62
+        },
+        {
+          "w": "the",
+          "start": 52.62,
+          "end": 52.76
+        },
+        {
+          "w": "centre-backs.",
+          "start": 52.76,
+          "end": 53.14
+        },
+        {
+          "w": "Now",
+          "start": 53.48,
+          "end": 53.66
+        },
+        {
+          "w": "there",
+          "start": 53.66,
+          "end": 53.86
+        },
+        {
+          "w": "are",
+          "start": 53.86,
+          "end": 53.98
+        },
+        {
+          "w": "three",
+          "start": 53.98,
+          "end": 54.22
+        },
+        {
+          "w": "at",
+          "start": 54.22,
+          "end": 54.44
+        },
+        {
+          "w": "the",
+          "start": 54.44,
+          "end": 54.52
+        },
+        {
+          "w": "back.",
+          "start": 54.52,
+          "end": 54.7
+        }
+      ]
+    },
+    {
+      "beat": "ball",
+      "text": "That frees both full-backs. Hakimi and Nuno Mendes fly forward like wingers.",
+      "start": 55.0,
+      "end": 58.46,
+      "words": [
+        {
+          "w": "That",
+          "start": 55.0,
+          "end": 55.12
+        },
+        {
+          "w": "frees",
+          "start": 55.12,
+          "end": 55.46
+        },
+        {
+          "w": "both",
+          "start": 55.46,
+          "end": 55.6
+        },
+        {
+          "w": "full-backs.",
+          "start": 55.6,
+          "end": 56.14
+        },
+        {
+          "w": "Hakimi",
+          "start": 56.36,
+          "end": 56.84
+        },
+        {
+          "w": "and",
+          "start": 56.84,
+          "end": 57.04
+        },
+        {
+          "w": "Nuno",
+          "start": 57.04,
+          "end": 57.28
+        },
+        {
+          "w": "Mendes",
+          "start": 57.28,
+          "end": 57.66
+        },
+        {
+          "w": "fly",
+          "start": 57.66,
+          "end": 57.84
+        },
+        {
+          "w": "forward",
+          "start": 57.84,
+          "end": 58.14
+        },
+        {
+          "w": "like",
+          "start": 58.14,
+          "end": 58.36
+        },
+        {
+          "w": "wingers.",
+          "start": 58.36,
+          "end": 58.72
+        }
+      ]
+    },
+    {
+      "beat": "ball",
+      "text": "And the wingers tuck inside, into the half-spaces.",
+      "start": 59.02,
+      "end": 61.34,
+      "words": [
+        {
+          "w": "And",
+          "start": 59.02,
+          "end": 59.1
+        },
+        {
+          "w": "the",
+          "start": 59.1,
+          "end": 59.16
+        },
+        {
+          "w": "wingers",
+          "start": 59.16,
+          "end": 59.42
+        },
+        {
+          "w": "tuck",
+          "start": 59.42,
+          "end": 59.56
+        },
+        {
+          "w": "inside,",
+          "start": 59.56,
+          "end": 60.02
+        },
+        {
+          "w": "into",
+          "start": 60.02,
+          "end": 60.48
+        },
+        {
+          "w": "the",
+          "start": 60.48,
+          "end": 60.6
+        },
+        {
+          "w": "half-spaces.",
+          "start": 60.6,
+          "end": 61.14
+        }
+      ]
+    },
+    {
+      "beat": "ball",
+      "text": "3-2-5. Five players on the last line, against a back four.",
+      "start": 61.52,
+      "tts": "Three, two, five! Five players on the last line, against a back four.",
+      "end": 64.92,
+      "words": [
+        {
+          "w": "3-2-5.",
+          "start": 61.52,
+          "end": 62.42
+        },
+        {
+          "w": "Five",
+          "start": 62.68,
+          "end": 62.88
+        },
+        {
+          "w": "players",
+          "start": 62.88,
+          "end": 63.16
+        },
+        {
+          "w": "on",
+          "start": 63.16,
+          "end": 63.32
+        },
+        {
+          "w": "the",
+          "start": 63.32,
+          "end": 63.4
+        },
+        {
+          "w": "last",
+          "start": 63.4,
+          "end": 63.62
+        },
+        {
+          "w": "line,",
+          "start": 63.62,
+          "end": 63.92
+        },
+        {
+          "w": "against",
+          "start": 63.92,
+          "end": 64.18
+        },
+        {
+          "w": "a",
+          "start": 64.18,
+          "end": 64.4
+        },
+        {
+          "w": "back",
+          "start": 64.4,
+          "end": 64.54
+        },
+        {
+          "w": "four.",
+          "start": 64.54,
+          "end": 64.78
+        }
+      ]
+    },
+    {
+      "beat": "ball",
+      "text": "Someone is always free.",
+      "start": 65.11,
+      "end": 66.2,
+      "words": [
+        {
+          "w": "Someone",
+          "start": 65.11,
+          "end": 65.29
+        },
+        {
+          "w": "is",
+          "start": 65.29,
+          "end": 65.39
+        },
+        {
+          "w": "always",
+          "start": 65.39,
+          "end": 65.65
+        },
+        {
+          "w": "free.",
+          "start": 65.65,
+          "end": 65.97
+        }
+      ]
+    },
+    {
+      "beat": "ball",
+      "text": "Then Dembélé drops deep as a false nine. Now the centre-back has a problem.",
+      "start": 66.38,
+      "tts": "Then Dembeleh drops deep as a false nine. Now the centre-back has a problem.",
+      "end": 69.84,
+      "words": [
+        {
+          "w": "Then",
+          "start": 66.38,
+          "end": 66.64
+        },
+        {
+          "w": "Dembélé",
+          "start": 66.9,
+          "end": 67.3
+        },
+        {
+          "w": "drops",
+          "start": 67.3,
+          "end": 67.52
+        },
+        {
+          "w": "deep",
+          "start": 67.52,
+          "end": 67.86
+        },
+        {
+          "w": "as",
+          "start": 67.86,
+          "end": 68.04
+        },
+        {
+          "w": "a",
+          "start": 68.04,
+          "end": 68.12
+        },
+        {
+          "w": "false",
+          "start": 68.12,
+          "end": 68.3
+        },
+        {
+          "w": "nine.",
+          "start": 68.3,
+          "end": 68.64
+        },
+        {
+          "w": "Now",
+          "start": 68.98,
+          "end": 69.14
+        },
+        {
+          "w": "the",
+          "start": 69.14,
+          "end": 69.28
+        },
+        {
+          "w": "centre-back",
+          "start": 69.28,
+          "end": 69.66
+        },
+        {
+          "w": "has",
+          "start": 69.66,
+          "end": 69.88
+        },
+        {
+          "w": "a",
+          "start": 69.88,
+          "end": 69.94
+        },
+        {
+          "w": "problem.",
+          "start": 69.94,
+          "end": 70.22
+        }
+      ]
+    },
+    {
+      "beat": "ball",
+      "text": "Follow him, and there's a hole behind you. Stay, and he turns unmarked.",
+      "start": 70.58,
+      "end": 73.93,
+      "words": [
+        {
+          "w": "Follow",
+          "start": 70.58,
+          "end": 70.74
+        },
+        {
+          "w": "him,",
+          "start": 70.74,
+          "end": 71.0
+        },
+        {
+          "w": "and",
+          "start": 71.24,
+          "end": 71.4
+        },
+        {
+          "w": "there's",
+          "start": 71.4,
+          "end": 71.6
+        },
+        {
+          "w": "a",
+          "start": 71.6,
+          "end": 71.65
+        },
+        {
+          "w": "hole",
+          "start": 71.64,
+          "end": 71.8
+        },
+        {
+          "w": "behind",
+          "start": 71.8,
+          "end": 72.08
+        },
+        {
+          "w": "you.",
+          "start": 72.08,
+          "end": 72.32
+        },
+        {
+          "w": "Stay,",
+          "start": 72.52,
+          "end": 72.74
+        },
+        {
+          "w": "and",
+          "start": 73.06,
+          "end": 73.12
+        },
+        {
+          "w": "he",
+          "start": 73.12,
+          "end": 73.22
+        },
+        {
+          "w": "turns",
+          "start": 73.22,
+          "end": 73.38
+        },
+        {
+          "w": "unmarked.",
+          "start": 73.38,
+          "end": 73.9
+        }
+      ]
+    },
+    {
+      "beat": "ball",
+      "text": "Either way, PSG win.",
+      "start": 74.11,
+      "end": 75.44,
+      "words": [
+        {
+          "w": "Either",
+          "start": 74.11,
+          "end": 74.29
+        },
+        {
+          "w": "way,",
+          "start": 74.29,
+          "end": 74.53
+        },
+        {
+          "w": "PSG",
+          "start": 74.75,
+          "end": 75.15
+        },
+        {
+          "w": "win.",
+          "start": 75.15,
+          "end": 75.31
+        }
+      ]
+    },
+    {
+      "beat": "proof",
+      "text": "Champions League final, 2025. Inter Milan.",
+      "start": 76.0,
+      "end": 78.85,
+      "words": [
+        {
+          "w": "Champions",
+          "start": 76.0,
+          "end": 76.24
+        },
+        {
+          "w": "League",
+          "start": 76.24,
+          "end": 76.56
+        },
+        {
+          "w": "final,",
+          "start": 76.56,
+          "end": 76.86
+        },
+        {
+          "w": "2025.",
+          "start": 76.86,
+          "end": 77.6
+        },
+        {
+          "w": "Inter",
+          "start": 78.18,
+          "end": 78.36
+        },
+        {
+          "w": "Milan.",
+          "start": 78.36,
+          "end": 78.62
+        }
+      ]
+    },
+    {
+      "beat": "proof",
+      "text": "PSG won 5-0. The biggest winning margin in the history of the final.",
+      "start": 79.04,
+      "tts": "PSG won five, nil! The biggest winning margin in the history of the final.",
+      "end": 82.49,
+      "words": [
+        {
+          "w": "PSG",
+          "start": 79.04,
+          "end": 79.42
+        },
+        {
+          "w": "won",
+          "start": 79.42,
+          "end": 79.85
+        },
+        {
+          "w": "5-0.",
+          "start": 79.85,
+          "end": 80.28
+        },
+        {
+          "w": "The",
+          "start": 80.62,
+          "end": 80.7
+        },
+        {
+          "w": "biggest",
+          "start": 80.7,
+          "end": 80.9
+        },
+        {
+          "w": "winning",
+          "start": 80.9,
+          "end": 81.14
+        },
+        {
+          "w": "margin",
+          "start": 81.14,
+          "end": 81.5
+        },
+        {
+          "w": "in",
+          "start": 81.5,
+          "end": 81.66
+        },
+        {
+          "w": "the",
+          "start": 81.66,
+          "end": 81.74
+        },
+        {
+          "w": "history",
+          "start": 81.74,
+          "end": 82.02
+        },
+        {
+          "w": "of",
+          "start": 82.02,
+          "end": 82.28
+        },
+        {
+          "w": "the",
+          "start": 82.28,
+          "end": 82.38
+        },
+        {
+          "w": "final.",
+          "start": 82.38,
+          "end": 82.6
+        }
+      ]
+    },
+    {
+      "beat": "payoff",
+      "text": "No superstar. Eleven players who press together and attack together.",
+      "start": 83.28,
+      "end": 86.35,
+      "words": [
+        {
+          "w": "No",
+          "start": 83.28,
+          "end": 83.44
+        },
+        {
+          "w": "superstar.",
+          "start": 83.44,
+          "end": 83.84
+        },
+        {
+          "w": "Eleven",
+          "start": 84.24,
+          "end": 84.52
+        },
+        {
+          "w": "players",
+          "start": 84.52,
+          "end": 84.88
+        },
+        {
+          "w": "who",
+          "start": 84.88,
+          "end": 85.02
+        },
+        {
+          "w": "press",
+          "start": 85.02,
+          "end": 85.16
+        },
+        {
+          "w": "together",
+          "start": 85.16,
+          "end": 85.42
+        },
+        {
+          "w": "and",
+          "start": 85.42,
+          "end": 85.64
+        },
+        {
+          "w": "attack",
+          "start": 85.64,
+          "end": 85.88
+        },
+        {
+          "w": "together.",
+          "start": 85.88,
+          "end": 86.18
+        }
+      ]
+    },
+    {
+      "beat": "payoff",
+      "text": "That's why PSG got better without Mbappé.",
+      "start": 86.54,
+      "end": 88.75,
+      "words": [
+        {
+          "w": "That's",
+          "start": 86.54,
+          "end": 86.72
+        },
+        {
+          "w": "why",
+          "start": 86.72,
+          "end": 86.84
+        },
+        {
+          "w": "PSG",
+          "start": 86.84,
+          "end": 87.36
+        },
+        {
+          "w": "got",
+          "start": 87.36,
+          "end": 87.56
+        },
+        {
+          "w": "better",
+          "start": 87.56,
+          "end": 87.82
+        },
+        {
+          "w": "without",
+          "start": 87.82,
+          "end": 88.1
+        },
+        {
+          "w": "Mbappé.",
+          "start": 88.1,
+          "end": 88.64
+        }
+      ]
+    }
+  ],
+  "voiceStatus": "chatterbox:default"
 }

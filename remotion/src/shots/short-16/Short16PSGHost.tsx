@@ -9,7 +9,7 @@ import { AMP } from './amp.gen';
 // Same PSG explainer, presented by "Coach Leo" — a procedural three.js host.
 export const compositionConfig = {
   id: 'Short16PSGHost',
-  durationInSeconds: 90,
+  durationInSeconds: 90.1,
   fps: 30,
   width: 1080,
   height: 1920,

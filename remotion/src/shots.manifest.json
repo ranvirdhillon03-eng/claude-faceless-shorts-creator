@@ -57,7 +57,7 @@
  },
  {
   "id": "Short15PSG",
-  "durationInSeconds": 90,
+  "durationInSeconds": 90.1,
   "fps": 30,
   "width": 1080,
   "height": 1920,
@@ -65,7 +65,7 @@
  },
  {
   "id": "Short16PSGHost",
-  "durationInSeconds": 90,
+  "durationInSeconds": 90.1,
   "fps": 30,
   "width": 1080,
   "height": 1920,
