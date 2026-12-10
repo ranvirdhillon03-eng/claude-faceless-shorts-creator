@@ -1,0 +1,178 @@
+{
+ "id": "short-15-psg-en",
+ "title": "How PSG got better without Mbappé",
+ "composition": "Short15PSG",
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 109.7
+ },
+ "voicePlan": "chatterbox:default",
+ "vo": [
+  {
+   "beat": "hook",
+   "text": "In 2024, PSG lost Kylian Mbappé.",
+   "start": 0.15
+  },
+  {
+   "beat": "hook",
+   "text": "Everyone said they were finished.",
+   "start": 3.65
+  },
+  {
+   "beat": "hook",
+   "text": "Then they won the Champions League. Twice.",
+   "start": 7.15
+  },
+  {
+   "beat": "hook",
+   "text": "This is how Luis Enrique built a team that got better without its superstar.",
+   "start": 10.65,
+   "tts": "This is how Lewis Enrique built a team that got better without its superstar."
+  },
+  {
+   "beat": "press",
+   "text": "Part one. Without the ball.",
+   "start": 14.15
+  },
+  {
+   "beat": "press",
+   "text": "It starts before the opponent even touches it.",
+   "start": 17.65
+  },
+  {
+   "beat": "press",
+   "text": "At kick-off, Vitinha smashes the ball straight out of play, deep in the opponent's half.",
+   "start": 21.15,
+   "tts": "At kick-off, Vitinya smashes the ball straight out of play, deep in the opponent's half."
+  },
+  {
+   "beat": "press",
+   "text": "Sounds crazy. But now they have a throw-in by their own corner flag…",
+   "start": 24.65
+  },
+  {
+   "beat": "press",
+   "text": "…and PSG are already there. Waiting.",
+   "start": 28.15
+  },
+  {
+   "beat": "press",
+   "text": "That's the press. And it's led by the striker.",
+   "start": 31.65
+  },
+  {
+   "beat": "press",
+   "text": "Dembélé doesn't sprint straight at the defender. He curves his run…",
+   "start": 35.15,
+   "tts": "Dembeleh doesn't sprint straight at the defender. He curves his run!"
+  },
+  {
+   "beat": "press",
+   "text": "…so his body blocks the pass to the other centre-back.",
+   "start": 38.65
+  },
+  {
+   "beat": "press",
+   "text": "The ball can only go one way. Out wide.",
+   "start": 42.15
+  },
+  {
+   "beat": "press",
+   "text": "And that's the trap. The winger jumps. The full-back pushes up. Every short pass is locked.",
+   "start": 45.65
+  },
+  {
+   "beat": "press",
+   "text": "The touchline becomes an extra defender.",
+   "start": 49.15
+  },
+  {
+   "beat": "press",
+   "text": "Ball won. Thirty metres from goal.",
+   "start": 52.65
+  },
+  {
+   "beat": "press",
+   "text": "That's how Dembélé went from an inconsistent winger to 35 goals and the Ballon d'Or.",
+   "start": 56.15,
+   "tts": "That's how Dembeleh went from an inconsistent winger to thirty-five goals and the Ballon dor."
+  },
+  {
+   "beat": "ball",
+   "text": "Part two. With the ball.",
+   "start": 59.65
+  },
+  {
+   "beat": "ball",
+   "text": "On paper, it's a 4-3-3.",
+   "start": 63.15,
+   "tts": "On paper, it's a four, three, three."
+  },
+  {
+   "beat": "ball",
+   "text": "But watch Vitinha. He drops between the centre-backs. Now there are three at the back.",
+   "start": 66.65,
+   "tts": "But watch Vitinya. He drops between the centre-backs. Now there are three at the back."
+  },
+  {
+   "beat": "ball",
+   "text": "That frees both full-backs. Hakimi and Nuno Mendes fly forward like wingers.",
+   "start": 70.15
+  },
+  {
+   "beat": "ball",
+   "text": "And the wingers tuck inside, into the half-spaces.",
+   "start": 73.65
+  },
+  {
+   "beat": "ball",
+   "text": "3-2-5. Five players on the last line, against a back four.",
+   "start": 77.15,
+   "tts": "Three, two, five! Five players on the last line, against a back four."
+  },
+  {
+   "beat": "ball",
+   "text": "Someone is always free.",
+   "start": 80.65
+  },
+  {
+   "beat": "ball",
+   "text": "Then Dembélé drops deep as a false nine. Now the centre-back has a problem.",
+   "start": 84.15,
+   "tts": "Then Dembeleh drops deep as a false nine. Now the centre-back has a problem."
+  },
+  {
+   "beat": "ball",
+   "text": "Follow him, and there's a hole behind you. Stay, and he turns unmarked.",
+   "start": 87.65
+  },
+  {
+   "beat": "ball",
+   "text": "Either way, PSG win.",
+   "start": 91.15
+  },
+  {
+   "beat": "proof",
+   "text": "Champions League final, 2025. Inter Milan.",
+   "start": 94.65
+  },
+  {
+   "beat": "proof",
+   "text": "PSG won 5-0. The biggest winning margin in the history of the final.",
+   "start": 98.15,
+   "tts": "PSG won five, nil! The biggest winning margin in the history of the final."
+  },
+  {
+   "beat": "payoff",
+   "text": "No superstar. Eleven players who press together and attack together.",
+   "start": 101.65
+  },
+  {
+   "beat": "payoff",
+   "text": "That's why PSG got better without Mbappé.",
+   "start": 105.15
+  }
+ ]
+}

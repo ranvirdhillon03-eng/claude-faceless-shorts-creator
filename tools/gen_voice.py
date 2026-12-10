@@ -39,6 +39,7 @@ DEFAULT_VOICE = "TX3LPaxmHKxFdv7VOQHJ"  # ElevenLabs premade "Liam"
 DEFAULT_KOKORO_VOICE = "am_michael"
 DEFAULT_PIPER_VOICE = "de_DE-thorsten-high"
 KOKORO_PY = os.path.join(ROOT, ".venv", "bin", "python")
+CHATTERBOX_PY = os.path.join(ROOT, ".venv-cb", "bin", "python")  # emotional EN voice (py3.11 venv)
 DEFAULT_MODEL = "eleven_multilingual_v2"
 MAX_ATEMPO = 1.3  # never speed a line up more than 30%
 
@@ -129,13 +130,14 @@ def kokoro_batch(voice, speed, jobs, engine="kokoro"):
     """Generate many lines in ONE subprocess (model loads once). jobs = [(text, out_wav)]."""
     if not jobs:
         return
-    if not os.path.exists(KOKORO_PY):
+    py = CHATTERBOX_PY if engine == "chatterbox" else KOKORO_PY
+    if not os.path.exists(py):
         sys.exit(f"Kokoro venv missing ({KOKORO_PY}). Set it up: uv venv -p 3.12 .venv && "
                  "uv pip install -p .venv torch --index-url https://download.pytorch.org/whl/cpu "
                  "&& uv pip install -p .venv kokoro soundfile  (+ apt install espeak-ng)")
     req = {"voice": voice, "speed": speed,
            "jobs": [{"text": j[0], "out": j[1], **({"caption": j[2]} if len(j) > 2 else {})} for j in jobs]}
-    r = subprocess.run([KOKORO_PY, os.path.join(ROOT, "tools", f"tts_{engine}.py")],
+    r = subprocess.run([py, os.path.join(ROOT, "tools", f"tts_{engine}.py")],
                        input=json.dumps(req), text=True)
     if r.returncode != 0:
         sys.exit("Kokoro TTS failed (see output above)")
@@ -179,8 +181,8 @@ def emit_ts(vo, path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--beats", required=True, help="path to the short's beats.json")
-    ap.add_argument("--engine", choices=["kokoro", "piper", "elevenlabs"], default="kokoro",
-                    help="kokoro = free local TTS (default, EN); piper = free local (DE etc.); elevenlabs = paid API")
+    ap.add_argument("--engine", choices=["kokoro", "piper", "chatterbox", "elevenlabs"], default="kokoro",
+                    help="kokoro = free local TTS (default, EN); chatterbox = free local EMOTIONAL EN (CB_EXAG/CB_CFG env); piper = free local (DE etc.); elevenlabs = paid API")
     ap.add_argument("--voice", default=None,
                     help="kokoro: am_michael (default), bm_george, af_heart, ... | elevenlabs: voice id")
     ap.add_argument("--speed", type=float, default=1.0, help="kokoro speaking speed")
@@ -198,11 +200,11 @@ def main():
     vdir = os.path.join(os.path.dirname(beats_path), "voice")
     os.makedirs(vdir, exist_ok=True)
 
-    kokoro = args.engine in ("kokoro", "piper")  # = local free engine
+    kokoro = args.engine in ("kokoro", "piper", "chatterbox")  # = local free engine
     if args.voice is None:
-        args.voice = {"kokoro": DEFAULT_KOKORO_VOICE, "piper": DEFAULT_PIPER_VOICE}.get(args.engine, DEFAULT_VOICE)
+        args.voice = {"kokoro": DEFAULT_KOKORO_VOICE, "piper": DEFAULT_PIPER_VOICE, "chatterbox": "default"}.get(args.engine, DEFAULT_VOICE)
     if kokoro:
-        args.model = f"{args.engine}@{args.speed}"
+        args.model = f"{args.engine}@{args.speed}" + (f"/{os.environ.get('CB_EXAG', 0.7)}/{os.environ.get('CB_CFG', 0.35)}" if args.engine == "chatterbox" else "")
     key = None
     if not kokoro:
         key = load_env().get("ELEVENLABS_API_KEY")
