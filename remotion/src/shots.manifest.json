@@ -48,6 +48,14 @@
   "transparent": false
  },
  {
+  "id": "Short14BarcaEN",
+  "durationInSeconds": 52.6,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "transparent": false
+ },
+ {
   "id": "Short2Math",
   "durationInSeconds": 42,
   "fps": 30,

@@ -253,6 +253,10 @@ def main():
         line["end"] = round(start + fdur, 2)
         # exact word times: raw alignment, scaled by the tempo fit, offset to global
         raw_words = json.load(open(raw + ".words.json", encoding="utf-8"))
+        # a phonetic `tts` variant must never leak into captions: map back to the scripted words
+        cap = line["text"].split()
+        if "tts" in line and len(cap) == len(raw_words):
+            raw_words = [{**w, "w": c} for w, c in zip(raw_words, cap)]
         line["words"] = [{"w": w["w"],
                           "start": round(start + w["start"] / tempo, 3),
                           "end": round(start + w["end"] / tempo, 3)} for w in raw_words]
