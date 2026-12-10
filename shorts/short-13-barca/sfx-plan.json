@@ -1,0 +1,216 @@
+{
+  "master": "remotion/out/Short13Barca-voiced.mp4",
+  "master_fps": 30,
+  "catalog": "media/library/sfx/catalog.json",
+  "render": {
+    "preview": "remotion/out/Short13Barca-voiced.mp4",
+    "out": "shorts/short-13-barca/output/short-13-sfx.mp4",
+    "end_s": 47.7,
+    "duck": true
+  },
+  "events": [
+    {
+      "at_s": 0.25,
+      "sfx_id": "impact-soft",
+      "gain_db": -10,
+      "shot": "hook",
+      "cue": "stat lands under first word"
+    },
+    {
+      "at_s": 6.9,
+      "sfx_id": "whoosh-reverse",
+      "gain_db": -11,
+      "shot": "setup",
+      "cue": "hook rewinds into the neutral shape"
+    },
+    {
+      "at_s": 9.25,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -10,
+      "shot": "setup",
+      "cue": "whole team pushes up to the halfway line"
+    },
+    {
+      "at_s": 9.45,
+      "sfx_id": "pop-reveal",
+      "gain_db": -11,
+      "shot": "setup",
+      "cue": "Opta chip"
+    },
+    {
+      "at_s": 10.1,
+      "sfx_id": "ui-toggle-on",
+      "gain_db": -12,
+      "shot": "setup",
+      "cue": "halfway line glows"
+    },
+    {
+      "at_s": 11.95,
+      "sfx_id": "ui-click-soft",
+      "gain_db": -9,
+      "shot": "setup",
+      "cue": "back four rings on 'Viererkette'"
+    },
+    {
+      "at_s": 13.3,
+      "sfx_id": "pencil-scribble",
+      "gain_db": -10,
+      "shot": "setup",
+      "cue": "ruler drawn through the back four"
+    },
+    {
+      "at_s": 16.0,
+      "sfx_id": "ui-send",
+      "gain_db": -10,
+      "shot": "quiz",
+      "cue": "through-ball arrow preview"
+    },
+    {
+      "at_s": 17.95,
+      "sfx_id": "clock-tick-soft",
+      "gain_db": -11,
+      "shot": "quiz",
+      "cue": "pause card"
+    },
+    {
+      "at_s": 20.6,
+      "sfx_id": "chess-piece-thock",
+      "gain_db": -8,
+      "shot": "reveal",
+      "cue": "back four step up together"
+    },
+    {
+      "at_s": 21.0,
+      "sfx_id": "launch-thump",
+      "gain_db": -12,
+      "shot": "reveal",
+      "cue": "through ball played"
+    },
+    {
+      "at_s": 21.05,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -10,
+      "shot": "reveal",
+      "cue": "ball travels"
+    },
+    {
+      "at_s": 23.75,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -12,
+      "shot": "reveal",
+      "cue": "striker runs"
+    },
+    {
+      "at_s": 26.0,
+      "sfx_id": "trap-snap",
+      "gain_db": -7,
+      "shot": "reveal",
+      "cue": "offside trap snaps shut"
+    },
+    {
+      "at_s": 26.05,
+      "sfx_id": "stamp-hit",
+      "gain_db": -8,
+      "shot": "reveal",
+      "cue": "ABSEITS stamp"
+    },
+    {
+      "at_s": 28.3,
+      "sfx_id": "pop-reveal",
+      "gain_db": -10,
+      "shot": "reveal",
+      "cue": "SPIELRAUM zone"
+    },
+    {
+      "at_s": 31.75,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -9,
+      "shot": "reveal",
+      "cue": "press arrows"
+    },
+    {
+      "at_s": 33.2,
+      "sfx_id": "chess-piece-capture",
+      "gain_db": -9,
+      "shot": "reveal",
+      "cue": "ball won"
+    },
+    {
+      "at_s": 33.6,
+      "sfx_id": "chime-reward",
+      "gain_db": -11,
+      "shot": "reveal",
+      "cue": "BALL ZURÜCK stamp"
+    },
+    {
+      "at_s": 33.95,
+      "sfx_id": "whoosh-soft",
+      "gain_db": -11,
+      "shot": "reveal",
+      "cue": "counter arrow"
+    },
+    {
+      "at_s": 35.3,
+      "sfx_id": "scan-hum",
+      "gain_db": -14,
+      "shot": "twist",
+      "cue": "risk kicker"
+    },
+    {
+      "at_s": 36.8,
+      "sfx_id": "glitch-zap",
+      "gain_db": -9,
+      "shot": "twist",
+      "cue": "one defender late"
+    },
+    {
+      "at_s": 37.55,
+      "sfx_id": "whoosh-wind",
+      "gain_db": -10,
+      "shot": "twist",
+      "cue": "striker through alone"
+    },
+    {
+      "at_s": 38.1,
+      "sfx_id": "impact-deep-soft",
+      "gain_db": -9,
+      "shot": "twist",
+      "cue": "ALLEIN VOR DEM TOR"
+    },
+    {
+      "at_s": 39.3,
+      "sfx_id": "page-flip",
+      "gain_db": -11,
+      "shot": "twist",
+      "cue": "Flick quote card"
+    },
+    {
+      "at_s": 41.6,
+      "sfx_id": "warm-shimmer",
+      "gain_db": -14,
+      "shot": "twist",
+      "cue": "'Ist es aber nicht.'"
+    },
+    {
+      "at_s": 43.9,
+      "sfx_id": "pop-reveal",
+      "gain_db": -9,
+      "shot": "loop",
+      "cue": "12x chip"
+    },
+    {
+      "at_s": 45.2,
+      "sfx_id": "pop-reveal",
+      "gain_db": -9,
+      "shot": "loop",
+      "cue": "0:4 chip"
+    },
+    {
+      "at_s": 46.6,
+      "sfx_id": "stamp-hit",
+      "gain_db": -9,
+      "shot": "loop",
+      "cue": "ABSEITS stamp returns — loop seam"
+    }
+  ]
+}
