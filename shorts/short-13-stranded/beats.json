@@ -1,0 +1,98 @@
+{
+  "id": "short-13-stranded",
+  "title": "72 Hours — What to do when you're stranded",
+  "subtype": "image-story",
+  "composition": "Short13Stranded",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 80
+  },
+  "voice": {
+    "id": "nPczCjzI2devNBz1zQrb",
+    "name": "Brian",
+    "model": "eleven_v3"
+  },
+  "voiceStatus": "pending",
+  "notes": "Windows are generous estimates (~2.4 wps); after the first voice pass, re-space starts to real clip lengths and rerun (cached).",
+  "vo": [
+    {
+      "beat": "hook",
+      "text": "You have seventy-two hours to live. And the ocean just took everything.",
+      "tts": "[intense] You have seventy-two hours to live... [dramatic pause] And the ocean just took everything.",
+      "start": 0.0,
+      "end": 5.4
+    },
+    {
+      "beat": "stop",
+      "text": "Your first instinct is to panic. Don't. Remember one word. STOP. Stop. Think. Observe. Plan.",
+      "tts": "[urgently] Your first instinct is to panic. [firmly] Don't. Remember one word... STOP. Stop. Think. Observe. Plan.",
+      "start": 6.0,
+      "end": 12.65
+    },
+    {
+      "beat": "threes",
+      "text": "Survival runs on the rule of threes. Three hours without shelter. Three days without water. Three weeks without food.",
+      "tts": "[seriously] Survival runs on the rule of threes. Three hours without shelter. Three days without water. Three weeks without food.",
+      "start": 13.25,
+      "end": 21.57
+    },
+    {
+      "beat": "shelter",
+      "text": "So forget food. Shelter comes first. Get out of the sun before it cooks you alive.",
+      "tts": "So forget food. Shelter comes first. [intense] Get out of the sun before it cooks you alive.",
+      "start": 22.17,
+      "end": 29.23
+    },
+    {
+      "beat": "sea",
+      "text": "Then water. And whatever you do, never drink the ocean. The salt makes your body lose more water than you drink.",
+      "tts": "Then water. [warning] And whatever you do... never drink the ocean. The salt makes your body lose more water than you drink.",
+      "start": 29.83,
+      "end": 38.98
+    },
+    {
+      "beat": "rain",
+      "text": "Catch rain in big leaves. Crack green coconuts. But only a few a day.",
+      "tts": "[calmer] Catch rain in big leaves. Crack green coconuts. But only a few a day.",
+      "start": 39.58,
+      "end": 45.82
+    },
+    {
+      "beat": "signal",
+      "text": "Day two. Build three fires in a triangle. It's the international signal for help.",
+      "tts": "[hopeful] Day two. Build three fires in a triangle. It's the international signal for help.",
+      "start": 46.42,
+      "end": 52.65
+    },
+    {
+      "beat": "calm",
+      "text": "Day three. Your fire is burning. For the first time, you feel safe.",
+      "tts": "[relieved] Day three. Your fire is burning. For the first time... you feel safe.",
+      "start": 53.25,
+      "end": 59.07
+    },
+    {
+      "beat": "twist",
+      "text": "Then you see them. Footprints. In the sand. And they're not yours.",
+      "tts": "[whispers] Then you see them. [tense] Footprints. In the sand. [whispers] And they're not yours.",
+      "start": 59.67,
+      "end": 65.07
+    },
+    {
+      "beat": "twist2",
+      "text": "They lead into the jungle. Toward smoke you never lit.",
+      "tts": "[ominous] They lead into the jungle... toward smoke you never lit.",
+      "start": 65.67,
+      "end": 70.23
+    },
+    {
+      "beat": "choice",
+      "text": "A. Follow the footprints. B. Stay by your fire. One choice. Choose wisely.",
+      "tts": "[intense] A... follow the footprints. B... stay by your fire. [pause] One choice. [whispers] Choose wisely.",
+      "start": 70.83,
+      "end": 76.65
+    }
+  ]
+}
