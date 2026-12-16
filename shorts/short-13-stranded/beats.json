@@ -7,92 +7,933 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "durationSec": 80
+    "durationSec": 74.5
   },
   "voice": {
     "id": "nPczCjzI2devNBz1zQrb",
     "name": "Brian",
     "model": "eleven_v3"
   },
-  "voiceStatus": "pending",
+  "voiceStatus": "kokoro:am_michael",
   "notes": "Windows are generous estimates (~2.4 wps); after the first voice pass, re-space starts to real clip lengths and rerun (cached).",
   "vo": [
     {
       "beat": "hook",
       "text": "You have seventy-two hours to live. And the ocean just took everything.",
       "tts": "[intense] You have seventy-two hours to live... [dramatic pause] And the ocean just took everything.",
-      "start": 0.0,
-      "end": 5.4
+      "start": 0.15,
+      "end": 4.56,
+      "speed": 0.92,
+      "words": [
+        {
+          "w": "You",
+          "start": 0.15,
+          "end": 0.385
+        },
+        {
+          "w": "have",
+          "start": 0.406,
+          "end": 0.694
+        },
+        {
+          "w": "seventy-two",
+          "start": 0.719,
+          "end": 1.321
+        },
+        {
+          "w": "hours",
+          "start": 1.373,
+          "end": 1.713
+        },
+        {
+          "w": "to",
+          "start": 1.743,
+          "end": 1.926
+        },
+        {
+          "w": "live.",
+          "start": 1.942,
+          "end": 2.23
+        },
+        {
+          "w": "And",
+          "start": 2.535,
+          "end": 2.755
+        },
+        {
+          "w": "the",
+          "start": 2.774,
+          "end": 2.994
+        },
+        {
+          "w": "ocean",
+          "start": 3.013,
+          "end": 3.331
+        },
+        {
+          "w": "just",
+          "start": 3.359,
+          "end": 3.628
+        },
+        {
+          "w": "took",
+          "start": 3.651,
+          "end": 3.92
+        },
+        {
+          "w": "everything.",
+          "start": 3.944,
+          "end": 4.506
+        }
+      ]
     },
     {
       "beat": "stop",
       "text": "Your first instinct is to panic. Don't. Remember one word. STOP. Stop. Think. Observe. Plan.",
       "tts": "[urgently] Your first instinct is to panic. [firmly] Don't. Remember one word... STOP. Stop. Think. Observe. Plan.",
-      "start": 6.0,
-      "end": 12.65
+      "start": 5.01,
+      "end": 14.27,
+      "speed": 1.0,
+      "words": [
+        {
+          "w": "Your",
+          "start": 5.005,
+          "end": 5.297
+        },
+        {
+          "w": "first",
+          "start": 5.322,
+          "end": 5.667
+        },
+        {
+          "w": "instinct",
+          "start": 5.697,
+          "end": 6.202
+        },
+        {
+          "w": "is",
+          "start": 6.245,
+          "end": 6.431
+        },
+        {
+          "w": "to",
+          "start": 6.447,
+          "end": 6.633
+        },
+        {
+          "w": "panic.",
+          "start": 6.649,
+          "end": 6.994
+        },
+        {
+          "w": "Don't.",
+          "start": 7.304,
+          "end": 7.887
+        },
+        {
+          "w": "Remember",
+          "start": 8.218,
+          "end": 8.769
+        },
+        {
+          "w": "one",
+          "start": 8.817,
+          "end": 9.079
+        },
+        {
+          "w": "word.",
+          "start": 9.101,
+          "end": 9.42
+        },
+        {
+          "w": "STOP.",
+          "start": 9.728,
+          "end": 10.362
+        },
+        {
+          "w": "Stop.",
+          "start": 10.697,
+          "end": 11.33
+        },
+        {
+          "w": "Think.",
+          "start": 11.665,
+          "end": 12.237
+        },
+        {
+          "w": "Observe.",
+          "start": 12.567,
+          "end": 13.318
+        },
+        {
+          "w": "Plan.",
+          "start": 13.663,
+          "end": 14.222
+        }
+      ]
     },
     {
       "beat": "threes",
       "text": "Survival runs on the rule of threes. Three hours without shelter. Three days without water. Three weeks without food.",
       "tts": "[seriously] Survival runs on the rule of threes. Three hours without shelter. Three days without water. Three weeks without food.",
-      "start": 13.25,
-      "end": 21.57
+      "start": 14.72,
+      "end": 22.67,
+      "speed": 1.0,
+      "words": [
+        {
+          "w": "Survival",
+          "start": 14.72,
+          "end": 15.236
+        },
+        {
+          "w": "runs",
+          "start": 15.281,
+          "end": 15.579
+        },
+        {
+          "w": "on",
+          "start": 15.605,
+          "end": 15.795
+        },
+        {
+          "w": "the",
+          "start": 15.812,
+          "end": 16.056
+        },
+        {
+          "w": "rule",
+          "start": 16.077,
+          "end": 16.376
+        },
+        {
+          "w": "of",
+          "start": 16.402,
+          "end": 16.592
+        },
+        {
+          "w": "threes.",
+          "start": 16.608,
+          "end": 17.015
+        },
+        {
+          "w": "Three",
+          "start": 17.331,
+          "end": 17.671
+        },
+        {
+          "w": "hours",
+          "start": 17.701,
+          "end": 18.042
+        },
+        {
+          "w": "without",
+          "start": 18.072,
+          "end": 18.517
+        },
+        {
+          "w": "shelter.",
+          "start": 18.556,
+          "end": 19.002
+        },
+        {
+          "w": "Three",
+          "start": 19.321,
+          "end": 19.682
+        },
+        {
+          "w": "days",
+          "start": 19.714,
+          "end": 20.02
+        },
+        {
+          "w": "without",
+          "start": 20.047,
+          "end": 20.52
+        },
+        {
+          "w": "water.",
+          "start": 20.561,
+          "end": 20.923
+        },
+        {
+          "w": "Three",
+          "start": 21.234,
+          "end": 21.553
+        },
+        {
+          "w": "weeks",
+          "start": 21.581,
+          "end": 21.9
+        },
+        {
+          "w": "without",
+          "start": 21.928,
+          "end": 22.345
+        },
+        {
+          "w": "food.",
+          "start": 22.381,
+          "end": 22.651
+        }
+      ]
     },
     {
       "beat": "shelter",
       "text": "So forget food. Shelter comes first. Get out of the sun before it cooks you alive.",
       "tts": "So forget food. Shelter comes first. [intense] Get out of the sun before it cooks you alive.",
-      "start": 22.17,
-      "end": 29.23
+      "start": 23.12,
+      "end": 28.32,
+      "speed": 1.02,
+      "gap_after": 0.35,
+      "words": [
+        {
+          "w": "So",
+          "start": 23.124,
+          "end": 23.344
+        },
+        {
+          "w": "forget",
+          "start": 23.364,
+          "end": 23.835
+        },
+        {
+          "w": "food.",
+          "start": 23.876,
+          "end": 24.222
+        },
+        {
+          "w": "Shelter",
+          "start": 24.532,
+          "end": 25.003
+        },
+        {
+          "w": "comes",
+          "start": 25.044,
+          "end": 25.404
+        },
+        {
+          "w": "first.",
+          "start": 25.436,
+          "end": 25.796
+        },
+        {
+          "w": "Get",
+          "start": 26.107,
+          "end": 26.291
+        },
+        {
+          "w": "out",
+          "start": 26.307,
+          "end": 26.49
+        },
+        {
+          "w": "of",
+          "start": 26.506,
+          "end": 26.649
+        },
+        {
+          "w": "the",
+          "start": 26.661,
+          "end": 26.845
+        },
+        {
+          "w": "sun",
+          "start": 26.861,
+          "end": 27.045
+        },
+        {
+          "w": "before",
+          "start": 27.061,
+          "end": 27.367
+        },
+        {
+          "w": "it",
+          "start": 27.393,
+          "end": 27.536
+        },
+        {
+          "w": "cooks",
+          "start": 27.549,
+          "end": 27.814
+        },
+        {
+          "w": "you",
+          "start": 27.837,
+          "end": 28.021
+        },
+        {
+          "w": "alive.",
+          "start": 28.037,
+          "end": 28.302
+        }
+      ]
     },
     {
       "beat": "sea",
       "text": "Then water. And whatever you do, never drink the ocean. The salt makes your body lose more water than you drink.",
       "tts": "Then water. [warning] And whatever you do... never drink the ocean. The salt makes your body lose more water than you drink.",
-      "start": 29.83,
-      "end": 38.98
+      "start": 28.67,
+      "end": 35.96,
+      "speed": 1.0,
+      "words": [
+        {
+          "w": "Then",
+          "start": 28.675,
+          "end": 29.031
+        },
+        {
+          "w": "water.",
+          "start": 29.062,
+          "end": 29.483
+        },
+        {
+          "w": "And",
+          "start": 29.8,
+          "end": 30.032
+        },
+        {
+          "w": "whatever",
+          "start": 30.052,
+          "end": 30.542
+        },
+        {
+          "w": "you",
+          "start": 30.585,
+          "end": 30.817
+        },
+        {
+          "w": "do,",
+          "start": 30.837,
+          "end": 31.017
+        },
+        {
+          "w": "never",
+          "start": 31.033,
+          "end": 31.368
+        },
+        {
+          "w": "drink",
+          "start": 31.397,
+          "end": 31.733
+        },
+        {
+          "w": "the",
+          "start": 31.762,
+          "end": 31.994
+        },
+        {
+          "w": "ocean.",
+          "start": 32.014,
+          "end": 32.349
+        },
+        {
+          "w": "The",
+          "start": 32.659,
+          "end": 32.881
+        },
+        {
+          "w": "salt",
+          "start": 32.9,
+          "end": 33.172
+        },
+        {
+          "w": "makes",
+          "start": 33.196,
+          "end": 33.517
+        },
+        {
+          "w": "your",
+          "start": 33.545,
+          "end": 33.817
+        },
+        {
+          "w": "body",
+          "start": 33.841,
+          "end": 34.113
+        },
+        {
+          "w": "lose",
+          "start": 34.136,
+          "end": 34.408
+        },
+        {
+          "w": "more",
+          "start": 34.432,
+          "end": 34.704
+        },
+        {
+          "w": "water",
+          "start": 34.727,
+          "end": 35.049
+        },
+        {
+          "w": "than",
+          "start": 35.077,
+          "end": 35.348
+        },
+        {
+          "w": "you",
+          "start": 35.372,
+          "end": 35.595
+        },
+        {
+          "w": "drink.",
+          "start": 35.614,
+          "end": 35.935
+        }
+      ]
     },
     {
       "beat": "rain",
       "text": "Catch rain in big leaves. Crack green coconuts. But only a few a day.",
       "tts": "[calmer] Catch rain in big leaves. Crack green coconuts. But only a few a day.",
-      "start": 39.58,
-      "end": 45.82
+      "start": 36.41,
+      "end": 41.24,
+      "speed": 1.02,
+      "words": [
+        {
+          "w": "Catch",
+          "start": 36.413,
+          "end": 36.75
+        },
+        {
+          "w": "rain",
+          "start": 36.779,
+          "end": 37.064
+        },
+        {
+          "w": "in",
+          "start": 37.089,
+          "end": 37.271
+        },
+        {
+          "w": "big",
+          "start": 37.286,
+          "end": 37.52
+        },
+        {
+          "w": "leaves.",
+          "start": 37.54,
+          "end": 37.929
+        },
+        {
+          "w": "Crack",
+          "start": 38.242,
+          "end": 38.626
+        },
+        {
+          "w": "green",
+          "start": 38.659,
+          "end": 39.043
+        },
+        {
+          "w": "coconuts.",
+          "start": 39.076,
+          "end": 39.636
+        },
+        {
+          "w": "But",
+          "start": 39.965,
+          "end": 40.167
+        },
+        {
+          "w": "only",
+          "start": 40.185,
+          "end": 40.432
+        },
+        {
+          "w": "a",
+          "start": 40.454,
+          "end": 40.611
+        },
+        {
+          "w": "few",
+          "start": 40.625,
+          "end": 40.827
+        },
+        {
+          "w": "a",
+          "start": 40.844,
+          "end": 41.002
+        },
+        {
+          "w": "day.",
+          "start": 41.015,
+          "end": 41.218
+        }
+      ]
     },
     {
       "beat": "signal",
       "text": "Day two. Build three fires in a triangle. It's the international signal for help.",
       "tts": "[hopeful] Day two. Build three fires in a triangle. It's the international signal for help.",
-      "start": 46.42,
-      "end": 52.65
+      "start": 41.69,
+      "end": 47.3,
+      "speed": 1.0,
+      "words": [
+        {
+          "w": "Day",
+          "start": 41.685,
+          "end": 42.062
+        },
+        {
+          "w": "two.",
+          "start": 42.095,
+          "end": 42.472
+        },
+        {
+          "w": "Build",
+          "start": 42.785,
+          "end": 43.123
+        },
+        {
+          "w": "three",
+          "start": 43.152,
+          "end": 43.49
+        },
+        {
+          "w": "fires",
+          "start": 43.519,
+          "end": 43.857
+        },
+        {
+          "w": "in",
+          "start": 43.886,
+          "end": 44.068
+        },
+        {
+          "w": "a",
+          "start": 44.084,
+          "end": 44.266
+        },
+        {
+          "w": "triangle.",
+          "start": 44.281,
+          "end": 44.775
+        },
+        {
+          "w": "It's",
+          "start": 45.098,
+          "end": 45.32
+        },
+        {
+          "w": "the",
+          "start": 45.339,
+          "end": 45.561
+        },
+        {
+          "w": "international",
+          "start": 45.58,
+          "end": 46.295
+        },
+        {
+          "w": "signal",
+          "start": 46.357,
+          "end": 46.727
+        },
+        {
+          "w": "for",
+          "start": 46.759,
+          "end": 46.981
+        },
+        {
+          "w": "help.",
+          "start": 47.0,
+          "end": 47.272
+        }
+      ]
     },
     {
       "beat": "calm",
       "text": "Day three. Your fire is burning. For the first time, you feel safe.",
       "tts": "[relieved] Day three. Your fire is burning. For the first time... you feel safe.",
-      "start": 53.25,
-      "end": 59.07
+      "start": 47.75,
+      "end": 52.62,
+      "speed": 0.92,
+      "gap_after": 0.8,
+      "words": [
+        {
+          "w": "Day",
+          "start": 47.745,
+          "end": 48.088
+        },
+        {
+          "w": "three.",
+          "start": 48.117,
+          "end": 48.612
+        },
+        {
+          "w": "Your",
+          "start": 48.935,
+          "end": 49.242
+        },
+        {
+          "w": "fire",
+          "start": 49.268,
+          "end": 49.575
+        },
+        {
+          "w": "is",
+          "start": 49.602,
+          "end": 49.798
+        },
+        {
+          "w": "burning.",
+          "start": 49.815,
+          "end": 50.289
+        },
+        {
+          "w": "For",
+          "start": 50.61,
+          "end": 50.838
+        },
+        {
+          "w": "the",
+          "start": 50.858,
+          "end": 51.086
+        },
+        {
+          "w": "first",
+          "start": 51.106,
+          "end": 51.435
+        },
+        {
+          "w": "time,",
+          "start": 51.464,
+          "end": 51.743
+        },
+        {
+          "w": "you",
+          "start": 51.767,
+          "end": 51.995
+        },
+        {
+          "w": "feel",
+          "start": 52.015,
+          "end": 52.294
+        },
+        {
+          "w": "safe.",
+          "start": 52.318,
+          "end": 52.597
+        }
+      ]
     },
     {
       "beat": "twist",
       "text": "Then you see them. Footprints. In the sand. And they're not yours.",
       "tts": "[whispers] Then you see them. [tense] Footprints. In the sand. [whispers] And they're not yours.",
-      "start": 59.67,
-      "end": 65.07
+      "start": 53.42,
+      "end": 59.03,
+      "speed": 0.85,
+      "gap_after": 0.6,
+      "words": [
+        {
+          "w": "Then",
+          "start": 53.421,
+          "end": 53.735
+        },
+        {
+          "w": "you",
+          "start": 53.763,
+          "end": 54.02
+        },
+        {
+          "w": "see",
+          "start": 54.042,
+          "end": 54.299
+        },
+        {
+          "w": "them.",
+          "start": 54.322,
+          "end": 54.636
+        },
+        {
+          "w": "Footprints.",
+          "start": 54.944,
+          "end": 55.858
+        },
+        {
+          "w": "In",
+          "start": 56.218,
+          "end": 56.469
+        },
+        {
+          "w": "the",
+          "start": 56.49,
+          "end": 56.813
+        },
+        {
+          "w": "sand.",
+          "start": 56.841,
+          "end": 57.235
+        },
+        {
+          "w": "And",
+          "start": 57.549,
+          "end": 57.816
+        },
+        {
+          "w": "they're",
+          "start": 57.839,
+          "end": 58.284
+        },
+        {
+          "w": "not",
+          "start": 58.323,
+          "end": 58.59
+        },
+        {
+          "w": "yours.",
+          "start": 58.613,
+          "end": 58.998
+        }
+      ]
     },
     {
       "beat": "twist2",
       "text": "They lead into the jungle. Toward smoke you never lit.",
       "tts": "[ominous] They lead into the jungle... toward smoke you never lit.",
-      "start": 65.67,
-      "end": 70.23
+      "start": 59.63,
+      "end": 63.43,
+      "speed": 0.88,
+      "words": [
+        {
+          "w": "They",
+          "start": 59.632,
+          "end": 59.945
+        },
+        {
+          "w": "lead",
+          "start": 59.972,
+          "end": 60.286
+        },
+        {
+          "w": "into",
+          "start": 60.313,
+          "end": 60.626
+        },
+        {
+          "w": "the",
+          "start": 60.653,
+          "end": 60.91
+        },
+        {
+          "w": "jungle.",
+          "start": 60.932,
+          "end": 61.359
+        },
+        {
+          "w": "Toward",
+          "start": 61.676,
+          "end": 62.087
+        },
+        {
+          "w": "smoke",
+          "start": 62.122,
+          "end": 62.478
+        },
+        {
+          "w": "you",
+          "start": 62.509,
+          "end": 62.755
+        },
+        {
+          "w": "never",
+          "start": 62.776,
+          "end": 63.132
+        },
+        {
+          "w": "lit.",
+          "start": 63.163,
+          "end": 63.409
+        }
+      ]
     },
     {
       "beat": "choice",
-      "text": "A. Follow the footprints. B. Stay by your fire. One choice. Choose wisely.",
-      "tts": "[intense] A... follow the footprints. B... stay by your fire. [pause] One choice. [whispers] Choose wisely.",
-      "start": 70.83,
-      "end": 76.65
+      "text": "Option A: follow the footprints. Option B: stay by your fire. One choice. Choose wisely.",
+      "tts": "[intense] Option A... follow the footprints. Option B... stay by your fire. [pause] One choice. [whispers] Choose wisely.",
+      "start": 63.88,
+      "end": 71.33,
+      "speed": 0.9,
+      "words": [
+        {
+          "w": "Option",
+          "start": 63.88,
+          "end": 64.311
+        },
+        {
+          "w": "A:",
+          "start": 64.348,
+          "end": 64.549
+        },
+        {
+          "w": "follow",
+          "start": 64.567,
+          "end": 64.998
+        },
+        {
+          "w": "the",
+          "start": 65.035,
+          "end": 65.294
+        },
+        {
+          "w": "footprints.",
+          "start": 65.316,
+          "end": 65.977
+        },
+        {
+          "w": "Option",
+          "start": 66.314,
+          "end": 66.841
+        },
+        {
+          "w": "B:",
+          "start": 66.887,
+          "end": 67.133
+        },
+        {
+          "w": "stay",
+          "start": 67.154,
+          "end": 67.541
+        },
+        {
+          "w": "by",
+          "start": 67.574,
+          "end": 67.82
+        },
+        {
+          "w": "your",
+          "start": 67.842,
+          "end": 68.228
+        },
+        {
+          "w": "fire.",
+          "start": 68.262,
+          "end": 68.648
+        },
+        {
+          "w": "One",
+          "start": 68.962,
+          "end": 69.291
+        },
+        {
+          "w": "choice.",
+          "start": 69.32,
+          "end": 69.868
+        },
+        {
+          "w": "Choose",
+          "start": 70.196,
+          "end": 70.719
+        },
+        {
+          "w": "wisely.",
+          "start": 70.764,
+          "end": 71.287
+        }
+      ]
     }
   ]
 }

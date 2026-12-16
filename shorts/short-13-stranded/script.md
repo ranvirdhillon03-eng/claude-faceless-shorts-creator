@@ -34,4 +34,20 @@ on-screen **A / B** choice. No loop.
 | 8 | CALM | survivor by fire at dusk | Day three. Your fire is burning. For the first time, you feel safe. | [relieved] |
 | 9 | TWIST | footprints into jungle | Then you see them. Footprints. In the sand. And they're not yours. | [whispers] [tense] |
 | 10 | TWIST 2 | smoke rising from jungle | They lead into the jungle. Toward smoke you never lit. | [ominous] |
-| 11 | CHOICE | survivor between jungle path and fire (+ A / B cards) | A. Follow the footprints. B. Stay by your fire. One choice. Choose wisely. | [intense] [whispers] |
+| 11 | CHOICE | survivor between jungle path and fire (+ A / B cards) | Option A: follow the footprints. Option B: stay by your fire. One choice. Choose wisely. | [intense] [whispers] |
+
+## Production notes (as built)
+- **Visuals:** no API key was available for image generation, so every scene is drawn in code
+  (`remotion/src/lib/survival.tsx` kit + `remotion/src/shots/short-13/scenes.tsx`): cinematic
+  silhouette style with animated waves, palms, fire, rain, smoke, footprints, grain + vignette.
+  Beats are derived from the VO line starts, so a new voice pass retimes the whole edit.
+- **Voice (current):** offline Kokoro TTS, voice `am_michael`, per-line pacing (`speed`,
+  `gap_after` in beats.json) via `tools/gen_voice_local.py`. Once an ElevenLabs key works, swap in
+  the emotional v3 voice (Brian) with:
+  `python tools/gen_voice.py --beats shorts/short-13-stranded/beats.json --voice nPczCjzI2devNBz1zQrb --model eleven_v3 --emit-ts remotion/src/shots/short-13/vo.gen.ts`
+  (gen_voice.py keeps the beats.json starts — re-check spacing before rendering).
+- **Render in this cloud container:** Remotion forces `--no-proxy-server`; set
+  `REMOTION_BROWSER` to a wrapper that strips that flag and passes `--proxy-server=$HTTPS_PROXY`
+  (frames.mjs / render-all.mjs read `REMOTION_BROWSER`).
+- **Mix:** `sfx-plan.json` (31 word-synced cues, library-only) → `mix_music.py --bed cinematic-min
+  --bed-gain -9` → `output/short-13-final.mp4` (74.5s, −16.6 LUFS).

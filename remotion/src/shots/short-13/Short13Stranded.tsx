@@ -1,7 +1,9 @@
 import React from 'react';
 import { AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig } from 'remotion';
 import { Captions, EASE_OUT, Kicker, ProgressBar, prog } from '../../lib/shorts';
-import { KenBurnsImage, StoryVignette } from '../../lib/story';
+import { AbsoluteFill as Fill } from 'remotion';
+import { Grain, Vignette } from '../../lib/survival';
+import { SCENES } from './scenes';
 import { FONT_DISPLAY, FONT_BODY } from '../../fonts';
 import { VO } from './vo.gen';
 
@@ -26,8 +28,6 @@ export const compositionConfig = {
 
 const FIRE = '#ffb347';
 const DANGER = '#ff5a4f';
-const IMG = (n: string) => `projects/short-13-stranded/${n}.png`;
-const IMAGES = ['b01-hook', 'b02-stop', 'b03-threes', 'b04-shelter', 'b05-sea', 'b06-rain', 'b07-fires', 'b08-safe', 'b09-prints', 'b10-smoke', 'b11-choice'];
 const XFADE = 12; // frames each beat under-laps the next
 
 const f = (s: number) => Math.round(s * FPS);
@@ -35,6 +35,12 @@ const f = (s: number) => Math.round(s * FPS);
 const wordAt = (i: number, re: RegExp, nth = 0): number => {
   const hits = (VO[i].words ?? []).filter((w) => re.test(w.w.replace(/[^A-Za-z0-9]/g, '')));
   return hits[nth]?.start ?? VO[i].start;
+};
+
+const XFadeIn: React.FC<{ frames: number; children: React.ReactNode }> = ({ frames, children }) => {
+  const frame = useCurrentFrame();
+  const o = frames > 0 ? prog(frame, 0, frames) : 1;
+  return <Fill style={{ opacity: o }}>{children}</Fill>;
 };
 
 // ---------- overlays ----------
@@ -153,17 +159,20 @@ const Short13Stranded: React.FC = () => {
   const beat = (i: number) => ({ from: starts[i], to: i + 1 < starts.length ? starts[i + 1] : durationInFrames });
   return (
     <AbsoluteFill style={{ background: '#05070a' }}>
-      {IMAGES.map((name, i) => {
+      {SCENES.map((Scene, i) => {
         const { from, to } = beat(i);
-        const isLast = i === IMAGES.length - 1;
+        const isLast = i === SCENES.length - 1;
         const dur = to - from + (isLast ? 0 : XFADE);
         return (
-          <Sequence key={name} from={from} durationInFrames={dur}>
-            <KenBurnsImage src={IMG(name)} dur={dur} variant={i} fadeIn={i === 0 ? 0 : XFADE} />
+          <Sequence key={i} from={from} durationInFrames={dur}>
+            <XFadeIn frames={i === 0 ? 0 : XFADE}>
+              <Scene dur={dur} />
+            </XFadeIn>
           </Sequence>
         );
       })}
-      <StoryVignette strength={0.6} />
+      <Vignette o={0.65} />
+      <Grain o={0.07} />
 
       <Sequence from={0} durationInFrames={beat(1).from}>
         <HookTitle />
