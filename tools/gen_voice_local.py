@@ -38,8 +38,21 @@ SR = 24000
 
 
 def phrases(text):
-    parts = re.findall(r"[^.?!]+[.?!]*", text)
+    """Split at sentence ends AND ellipses; '…' marks a dramatic pause, '?' a thinking pause."""
+    parts = re.findall(r"[^.?!…]+(?:\.\.\.|…|[.?!])*", text)
     return [p.strip() for p in parts if p.strip()]
+
+
+def pause_after(phrase, base):
+    if phrase.endswith(("…", "...")):
+        return base * 3.0   # dramatic beat
+    if phrase.endswith("?"):
+        return base * 2.4   # let the viewer think
+    return base
+
+
+def speakable(phrase):
+    return phrase.replace("…", ".").replace("...", ".").strip()
 
 
 def word_times(phrase, t0, dur):
@@ -90,7 +103,7 @@ def main():
         speed = float(line.get("speed", args.speed))
         ps = phrases(line["text"])
         for j, p in enumerate(ps):
-            audio, sr = k.create(p, voice=args.voice, speed=speed, lang="en-us")
+            audio, sr = k.create(speakable(p), voice=args.voice, speed=speed, lang="en-us")
             assert sr == SR, sr
             audio = trim(audio.astype(np.float32))
             d = len(audio) / SR
@@ -98,7 +111,7 @@ def main():
             track.append(audio)
             t += d
             if j < len(ps) - 1:
-                pg = args.phrase_gap * (1.8 if p.endswith(("...", "…")) else 1.0)
+                pg = pause_after(p, args.phrase_gap)
                 track.append(np.zeros(int(pg * SR), dtype=np.float32))
                 t += pg
         line["start"], line["end"], line["words"] = round(line_start, 2), round(t, 2), words
