@@ -1,8 +1,9 @@
 import React from 'react';
 import { AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig } from 'remotion';
-import { Captions, ProgressBar, prog } from '../../lib/shorts';
-import { ChoicePrompt, DayClock, Objectives, StatBars, StatKeyframe, Toasts } from '../../lib/gamehud';
-import { Grain, Vignette } from '../../lib/survival';
+import { ProgressBar, prog } from '../../lib/shorts';
+import { StatKeyframe } from '../../lib/gamehud';
+import { BLOOD, BpmKey, CineCaptions, CineChoice, CineGrade, StatusKey, Vitals, WhatIfTitle } from '../../lib/cinehud';
+import { Grain } from '../../lib/survival';
 import { SCENES } from './scenes';
 import { FPS, L, lf, lineStartFrame, wordAt } from './timing';
 import { VO } from './vo.gen';
@@ -38,27 +39,42 @@ const STATS: StatKeyframe[] = [
   { t: w(L.calm, 'burning'), health: 78, energy: 62 },
   { t: w(L.twist, 'yours'), health: 78 },
 ];
-const OBJECTIVES = [
-  { t: VO[L.wake].start, text: 'Survive' },
-  { t: w(L.threes, 'not'), text: 'Build a shelter', done: w(L.shelter, 'ground') },
-  { t: VO[L.sea].start, text: 'Find fresh water', done: w(L.water, 'cracks') },
-  { t: VO[L.signal].start, text: 'Get rescued' },
-  { t: w(L.twist, 'yours'), text: '??? Who else is here?' },
+const BPM: BpmKey[] = [
+  { t: 0, bpm: 88 },
+  { t: w(L.storm, 'storm'), bpm: 118 },
+  { t: w(L.wave, 'wave'), bpm: 152 },
+  { t: w(L.black, 'black'), bpm: 41 },
+  { t: VO[L.wake].start, bpm: 64 },
+  { t: w(L.panic, 'scream'), bpm: 146 },
+  { t: w(L.panic, 'breathe'), bpm: 94 },
+  { t: VO[L.threes].start, bpm: 86 },
+  { t: w(L.sea, 'thirsty'), bpm: 104 },
+  { t: VO[L.water].start, bpm: 90 },
+  { t: VO[L.calm].start, bpm: 72 },
+  { t: w(L.twist, 'footprints'), bpm: 128 },
+  { t: w(L.twist, 'yours'), bpm: 171 },
+  { t: VO[L.choice].start, bpm: 139 },
 ];
-const TOASTS = [
-  { t: w(L.black, 'black'), text: '⚠ YOU PASSED OUT', color: '#ff5a5f' },
-  { t: w(L.shelter, 'ground') + 0.3, text: '+ SHELTER BUILT' },
-  { t: w(L.sea, 'thirsty'), text: '⚠ THIRST CRITICAL', color: '#ff5a5f' },
-  { t: w(L.water, 'rain') + 0.2, text: '+ RAIN WATER', color: '#4fc3f7' },
-  { t: w(L.water, 'cracks') + 0.2, text: '+ COCONUT', color: '#7CFC9A' },
-  { t: w(L.signal, 'triangle') + 0.2, text: '+ SIGNAL FIRES', color: FIRE },
-  { t: w(L.twist, 'yours'), text: '⚠ YOU ARE NOT ALONE', color: '#ff5a5f' },
+const STATUS: StatusKey[] = [
+  { t: 0, text: 'At sea' },
+  { t: w(L.storm, 'storm'), text: 'Storm warning', danger: true },
+  { t: w(L.wave, 'wave'), text: 'Man overboard', danger: true },
+  { t: VO[L.wake].start, text: 'Stranded · Day 1' },
+  { t: w(L.panic, 'scream'), text: 'Panic', danger: true },
+  { t: w(L.panic, 'breathe'), text: 'Stranded · Day 1' },
+  { t: w(L.shelter, 'branch'), text: 'Building shelter' },
+  { t: w(L.shelter, 'ground'), text: 'Shelter built' },
+  { t: w(L.sea, 'thirsty'), text: 'Dehydrated', danger: true },
+  { t: w(L.water, 'cracks'), text: 'Hydrated' },
+  { t: VO[L.signal].start, text: 'Day 2 · Signaling' },
+  { t: VO[L.calm].start, text: 'Day 3 · Stable' },
+  { t: w(L.twist, 'yours'), text: 'You are not alone', danger: true },
 ];
-const DAYS = [
-  { t: 0, label: 'AT SEA' },
-  { t: VO[L.wake].start, label: 'DAY 1' },
-  { t: VO[L.signal].start, label: 'DAY 2' },
-  { t: VO[L.calm].start, label: 'DAY 3' },
+const KEYWORDS = [
+  'storm', 'wave', 'black', 'island', 'alone', 'scream', 'panic', 'breathe', 'threes', 'shelter', 'water', 'food',
+  'tree', 'thick', 'heat', 'thirsty', 'drink', 'salt', 'thirstier', 'rain', 'coconut', 'seam', 'few', 'seen',
+  'triangle', 'help', 'smoke', 'burning', 'make', 'footprints', 'bare', 'yours', 'jungle', 'never', 'do',
+  'normal', 'eyes', 'sense', 'food…', 'option', 'think', 'carefully', 'signal', 'fire',
 ];
 
 const XFadeIn: React.FC<{ frames: number; children: React.ReactNode }> = ({ frames, children }) => {
@@ -86,6 +102,7 @@ const Short13Stranded: React.FC = () => {
   const twistFrom = beat(L.twist).from;
   return (
     <AbsoluteFill style={{ background: '#05070a' }}>
+      <AbsoluteFill style={{ filter: 'saturate(0.78) contrast(1.1) brightness(0.84)' }}>
       {SCENES.map((Scene, i) => {
         const { from, to } = beat(i);
         const isLast = i === SCENES.length - 1;
@@ -98,22 +115,21 @@ const Short13Stranded: React.FC = () => {
           </Sequence>
         );
       })}
-      <Vignette o={0.35} />
-      <Grain o={0.04} />
+      </AbsoluteFill>
+      <CineGrade />
+      <Grain o={0.05} />
       <Sequence from={twistFrom} durationInFrames={beat(L.smoke).from - twistFrom}>
         <TwistFlash at={lf(twistFrom, L.twist, 'yours')} />
       </Sequence>
 
+      <WhatIfTitle kicker="What if" title="You Were Stranded On An Island?" until={VO[L.wave].start - 0.2} top={560} />
       <HudGate>
-        <StatBars keys={STATS} glitchAt={[w(L.black, 'black'), w(L.twist, 'yours')]} />
-        <DayClock days={DAYS} />
-        <Objectives items={OBJECTIVES} top={470} />
-        <Toasts items={TOASTS} top={580} />
+        <Vitals bpm={BPM} status={STATUS} stats={STATS} glitchAt={[w(L.black, 'black'), w(L.twist, 'yours')]} />
       </HudGate>
-      <ChoicePrompt at={w(L.choice, 'a')} aAt={w(L.choice, 'a')} bAt={w(L.choice, 'b')} a="Follow the footprints" b="Stay by your fire" top={560} />
+      <CineChoice at={w(L.choice, 'a')} aAt={w(L.choice, 'a')} bAt={w(L.choice, 'b')} a="Follow the footprints" b="Stay by your fire" top={640} />
 
-      <Captions lines={VO} y={1560} size={56} accent={FIRE} maxWords={3} plate />
-      <ProgressBar color={FIRE} />
+      <CineCaptions lines={VO} keywords={KEYWORDS} y={1610} size={62} />
+      <ProgressBar color={BLOOD} />
     </AbsoluteFill>
   );
 };

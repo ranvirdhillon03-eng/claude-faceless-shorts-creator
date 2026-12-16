@@ -8,14 +8,15 @@ import {
   BigWave, Campfire, Cloud, Coconut, Debris, Hero, INK, JungleWall, LeanTo, Lightning, PalmTree, Rock, Sailboat, Sand, Sea, Shadow, Shore,
 } from '../../lib/gameart';
 import { Rain, Sky, Smoke, Stars, Svg } from '../../lib/survival';
-import { FONT_BODY, FONT_DISPLAY } from '../../fonts';
+import { FONT_BODY, FONT_CINE, FONT_DISPLAY } from '../../fonts';
+import { BLOOD } from '../../lib/cinehud';
 import { EASE_OUT, prog } from '../../lib/shorts';
 import { lf, L } from './timing';
 
 export type SceneP = { dur: number; from: number };
 const FIRE = '#ffb347';
 const DANGER = '#ff5a4f';
-const RIGHT_COL: React.CSSProperties = { position: 'absolute', top: 250, left: 490, width: 430, display: 'flex', flexDirection: 'column', gap: 12 };
+const RIGHT_COL: React.CSSProperties = { position: 'absolute', top: 250, left: 500, width: 450, display: 'flex', flexDirection: 'column', gap: 12 };
 
 // ---------- overlay helpers ----------
 const Pop: React.FC<{ at: number; until?: number; children: React.ReactNode }> = ({ at, until, children }) => {
@@ -25,15 +26,16 @@ const Pop: React.FC<{ at: number; until?: number; children: React.ReactNode }> =
   if (p * out <= 0.01) return null;
   return <div style={{ opacity: p * out, transform: `translateX(${(1 - p) * 30}px)` }}>{children}</div>;
 };
-const Step: React.FC<{ n: string; text: string; color?: string }> = ({ n, text, color = FIRE }) => (
-  <div style={{ display: 'flex', alignItems: 'center', gap: 14, background: 'rgba(12,11,18,0.8)', borderRadius: 14, padding: '10px 18px 10px 10px', border: `2px solid ${color}` }}>
-    <div style={{ minWidth: 46, height: 46, borderRadius: 999, background: color, color: '#111', fontFamily: FONT_DISPLAY, fontWeight: 700, fontSize: 30, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{n}</div>
-    <div style={{ fontFamily: FONT_DISPLAY, fontWeight: 700, fontSize: 32, color: '#fff', lineHeight: 1.1 }}>{text}</div>
+const CSH = '0 3px 12px rgba(0,0,0,0.9)';
+const Step: React.FC<{ n: string; text: string; color?: string }> = ({ n, text }) => (
+  <div style={{ display: 'flex', alignItems: 'center', gap: 18, background: 'rgba(4,7,11,0.66)', padding: '12px 20px', borderLeft: '4px solid rgba(255,255,255,0.75)' }}>
+    <div style={{ fontFamily: FONT_CINE, fontSize: 46, lineHeight: 1, color: BLOOD, textShadow: CSH, minWidth: 30 }}>{n}</div>
+    <div style={{ fontFamily: FONT_CINE, fontSize: 34, color: '#fff', lineHeight: 1.15, textShadow: CSH }}>{text}</div>
   </div>
 );
 const Question: React.FC<{ text: string }> = ({ text }) => (
-  <div style={{ fontFamily: FONT_DISPLAY, fontWeight: 700, fontSize: 46, lineHeight: 1.1, color: '#fff', background: 'rgba(12,11,18,0.85)', padding: '16px 22px', borderRadius: 18, border: '3px solid #fff' }}>
-    <span style={{ color: FIRE, fontSize: 26, letterSpacing: 4, display: 'block', fontFamily: FONT_BODY }}>THINK</span>
+  <div style={{ fontFamily: FONT_CINE, fontSize: 48, lineHeight: 1.15, color: '#fff', background: 'rgba(4,7,11,0.7)', padding: '18px 24px', borderLeft: `4px solid ${BLOOD}`, textShadow: CSH }}>
+    <span style={{ color: BLOOD, fontSize: 24, letterSpacing: 8, display: 'block', fontFamily: FONT_BODY, fontWeight: 600, marginBottom: 6 }}>THINK</span>
     {text}
   </div>
 );

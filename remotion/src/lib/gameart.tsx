@@ -5,8 +5,8 @@ import React from 'react';
 import { random, useCurrentFrame } from 'remotion';
 import { exprAt, FaceRig, Key } from './character';
 
-export const INK = '#1b1822';
-const ink = (w = 6) => ({ stroke: INK, strokeWidth: w, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const });
+export const INK = 'rgba(6,10,18,0.42)';
+const ink = (w = 6) => ({ stroke: INK, strokeWidth: w * 0.5, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const });
 
 export const Shadow: React.FC<{ x: number; y: number; rx: number; ry?: number; o?: number }> = ({ x, y, rx, ry = rx * 0.18, o = 0.28 }) => (
   <ellipse cx={x} cy={y} rx={rx} ry={ry} fill="#000" opacity={o} />
@@ -302,7 +302,7 @@ export const Hero: React.FC<{
         <Limb x={100} y={hipY - 235} rot={-armR} len={210} w={58} fill={SHIRT} end={SKIN} endR={26} />
         {/* head */}
         <g transform={`translate(0 ${hipY - 400}) scale(0.42)`}>
-          <FaceRig e={e} blinkSeed={seed} dirt ink={14} bust={false} light={light} />
+          <FaceRig e={e} blinkSeed={seed} dirt ink={5} bust={false} light={light} />
         </g>
       </g>
     </g>

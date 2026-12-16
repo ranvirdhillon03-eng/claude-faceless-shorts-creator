@@ -34,7 +34,7 @@ const Icon: React.FC<{ k: StatKey; color: string }> = ({ k, color }) => (
 );
 
 // value of a stat at global second t (0.6s eased transitions between keys)
-const statAt = (keys: StatKeyframe[], k: StatKey, t: number) => {
+export const statAt = (keys: StatKeyframe[], k: StatKey, t: number) => {
   let v = NaN;
   let prev = NaN;
   let since = 1e9;

@@ -13,3 +13,6 @@ export const FONT_SERIF = loadSerif('normal', { weights: ['500', '600'], subsets
 // heavy editorial serif for the vox collage engine's headlines (Publico-ish; Spectral maxes
 // at 600 and reads too light/bookish over collage layers)
 export const FONT_EDITORIAL = loadEditorial('normal', { weights: ['600', '700', '900'], subsets: ['latin'] }).fontFamily;
+// cinematic "what if" simulation captions (Times-like book serif)
+import { loadFont as loadCine } from '@remotion/google-fonts/LibreCaslonText';
+export const FONT_CINE = loadCine('normal', { weights: ['400', '700'], subsets: ['latin'] }).fontFamily;

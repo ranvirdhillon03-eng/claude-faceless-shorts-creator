@@ -47,3 +47,17 @@ A, then B, then straight at the viewer: "What would you do?"
 - Cloud container render: Remotion forces `--no-proxy-server`; set `REMOTION_BROWSER` to a wrapper
   that strips it and passes `--proxy-server=$HTTPS_PROXY` (frames.mjs / render-all.mjs read it).
 - Mix: `sfx-plan.json` (word-synced library cues (storm/wave/blackout intro + game UI sounds)) → `mix_music.py --bed cinematic-min --bed-gain -9`.
+
+## v4 — "What if" simulation look (reference: @simulator_universe, "What If You Fell Of A Cruise Ship")
+
+What the reference does, and how it maps here:
+
+| Reference | Here |
+|---|---|
+| Dark, cold, rainy night grade; no cartoon outlines | `CineGrade` (teal multiply + vignette + top/bottom fades), scene stack `saturate(.78) contrast(1.1) brightness(.84)`; game-art outlines softened to 42% alpha, half width |
+| Book-serif sentence captions, white, ONE word in red | `CineCaptions` (Libre Caslon Text, phrase chunks ≤7 words, keyword list → red italic), y=1610 |
+| Diegetic vitals: `HEART RATE / 113 BPM / MAN OVERBOARD` | `Vitals`: pulsing BPM keyed to the story (88 → 152 wave → 41 blackout → 171 "not yours"), status line, thin Hunger/Thirst/Energy bars |
+| Title format "What If You …" | `WhatIfTitle`: "WHAT IF — You Were Stranded On An Island?" over the storm intro |
+| Dark-ambient drone music (Lustmord) | library bed `dark-drone` (ffmpeg-synthesized, catalogued) |
+
+Kit: `remotion/src/lib/cinehud.tsx`.
