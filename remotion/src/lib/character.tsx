@@ -61,7 +61,8 @@ const mouthPath = (m: Mouth) => {
 };
 
 // The face rig, drawn around (0,0) = between the eyes. ~620px wide at scale 1.
-export const FaceRig: React.FC<{ e: Required<Expr>; blinkSeed?: number; light?: string; dirt?: boolean }> = ({ e, blinkSeed = 0, light, dirt = true }) => {
+export const FaceRig: React.FC<{ e: Required<Expr>; blinkSeed?: number; light?: string; dirt?: boolean; ink?: number; bust?: boolean }> = ({ e, blinkSeed = 0, light, dirt = true, ink = 0, bust = true }) => {
+  const INK = { stroke: '#1b1822', strokeWidth: ink, strokeLinejoin: 'round' as const };
   const frame = useCurrentFrame();
   const bc = (frame + blinkSeed * 37) % 96;
   const blink = bc < 5 ? Math.sin((bc / 5) * Math.PI) : 0;
@@ -80,7 +81,7 @@ export const FaceRig: React.FC<{ e: Required<Expr>; blinkSeed?: number; light?: 
             <ellipse cx={cx} cy={0} rx={62} ry={40} />
           </clipPath>
         </defs>
-        <ellipse cx={cx} cy={0} rx={62} ry={40} fill="#f4efe6" />
+        <ellipse cx={cx} cy={0} rx={62} ry={40} fill="#f4efe6" {...INK} />
         <g clipPath={`url(#${id})`}>
           <circle cx={cx + lx * 26} cy={ly * 14} r={30} fill="#4a3324" />
           <circle cx={cx + lx * 26} cy={ly * 14} r={15 * e.pupil} fill="#0c0806" />
@@ -95,20 +96,24 @@ export const FaceRig: React.FC<{ e: Required<Expr>; blinkSeed?: number; light?: 
   };
   return (
     <g>
-      {/* neck + torn shirt */}
-      <path d="M -150 300 L -130 520 L 130 520 L 150 300 Z" fill={SKIN_SH} />
-      <path d="M -420 700 Q -380 470 -150 430 L 0 560 L 150 430 Q 380 470 420 700 Z" fill="#e8e2d4" />
-      <path d="M -150 430 L 0 560 L 150 430 L 110 425 L 0 520 L -110 425 Z" fill="#cfc6b3" />
-      <path d="M 200 520 l 40 60 l -20 10 l 30 70" stroke="#b8ad97" strokeWidth={6} fill="none" />
+      {bust && (
+        <g>
+          {/* neck + torn shirt */}
+          <path d="M -150 300 L -130 520 L 130 520 L 150 300 Z" fill={SKIN_SH} />
+          <path d="M -420 700 Q -380 470 -150 430 L 0 560 L 150 430 Q 380 470 420 700 Z" fill="#e8e2d4" />
+          <path d="M -150 430 L 0 560 L 150 430 L 110 425 L 0 520 L -110 425 Z" fill="#cfc6b3" />
+          <path d="M 200 520 l 40 60 l -20 10 l 30 70" stroke="#b8ad97" strokeWidth={6} fill="none" />
+        </g>
+      )}
       {/* ears */}
-      <ellipse cx={-262} cy={20} rx={38} ry={62} fill={SKIN_SH} />
-      <ellipse cx={262} cy={20} rx={38} ry={62} fill={SKIN_SH} />
+      <ellipse cx={-262} cy={20} rx={38} ry={62} fill={SKIN_SH} {...INK} />
+      <ellipse cx={262} cy={20} rx={38} ry={62} fill={SKIN_SH} {...INK} />
       {/* head */}
-      <path d="M -260 -120 Q -270 220 -120 330 Q 0 400 120 330 Q 270 220 260 -120 Q 250 -330 0 -340 Q -250 -330 -260 -120 Z" fill={SKIN} />
+      <path d="M -260 -120 Q -270 220 -120 330 Q 0 400 120 330 Q 270 220 260 -120 Q 250 -330 0 -340 Q -250 -330 -260 -120 Z" fill={SKIN} {...INK} />
       {/* stubble */}
       <path d="M -220 150 Q -150 340 0 370 Q 150 340 220 150 Q 150 260 0 270 Q -150 260 -220 150 Z" fill="#5a3f30" opacity={0.28} />
       {/* messy wet hair */}
-      <path d="M -275 -60 Q -300 -300 -120 -360 Q 0 -420 140 -370 Q 300 -320 280 -60 Q 250 -200 170 -230 Q 190 -150 120 -190 Q 60 -250 -10 -200 Q -40 -260 -110 -210 Q -150 -170 -200 -200 Q -240 -150 -275 -60 Z" fill={HAIR} />
+      <path d="M -275 -60 Q -300 -300 -120 -360 Q 0 -420 140 -370 Q 300 -320 280 -60 Q 250 -200 170 -230 Q 190 -150 120 -190 Q 60 -250 -10 -200 Q -40 -260 -110 -210 Q -150 -170 -200 -200 Q -240 -150 -275 -60 Z" fill={HAIR} {...INK} />
       <path d="M -120 -215 q 10 60 -40 110" stroke={HAIR} strokeWidth={16} fill="none" strokeLinecap="round" />
       {eye(-120, -1)}
       {eye(120, 1)}
@@ -156,56 +161,3 @@ export const Face: React.FC<{ keys: Key[]; x?: number; y?: number; s?: number; l
   );
 };
 
-// Full body. pose: stand | sit | kneel. Head is the face rig at small scale.
-export const Survivor: React.FC<{ x: number; y: number; s?: number; pose?: 'stand' | 'sit' | 'kneel'; keys?: Key[]; armUp?: number; seed?: number; shade?: number }> = ({
-  x, y, s = 1, pose = 'stand', keys = [{ at: 0 }], armUp = 0, seed = 0, shade = 0,
-}) => {
-  const frame = useCurrentFrame();
-  const e = exprAt(keys, frame);
-  const breathe = Math.sin(frame / 20 + seed) * 2;
-  const shirt = '#e8e2d4';
-  const pants = '#3d5470';
-  const legs =
-    pose === 'stand' ? (
-      <g fill={pants}>
-        <path d="M -60 0 L -70 260 L -30 260 L -5 40 L 5 40 L 30 260 L 70 260 L 60 0 Z" />
-        <rect x={-74} y={250} width={44} height={22} rx={8} fill={SKIN_SH} />
-        <rect x={30} y={250} width={44} height={22} rx={8} fill={SKIN_SH} />
-      </g>
-    ) : pose === 'sit' ? (
-      <g fill={pants}>
-        <path d="M -62 0 L 120 30 L 120 80 L -62 70 Z" />
-        <path d="M 100 30 L 140 160 L 100 170 L 76 60 Z" />
-        <rect x={96} y={156} width={56} height={22} rx={8} fill={SKIN_SH} />
-      </g>
-    ) : (
-      <g fill={pants}>
-        <path d="M -60 0 L -60 140 L 120 150 L 120 110 L 0 90 L 40 0 Z" />
-        <rect x={110} y={120} width={50} height={30} rx={8} fill={SKIN_SH} />
-      </g>
-    );
-  const armR = -10 - armUp * 120;
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <g transform={pose === 'stand' ? 'translate(0 -270)' : pose === 'kneel' ? 'translate(0 -140)' : 'translate(0 -70)'}>
-        {legs}
-        <g transform={`translate(0 ${breathe})`}>
-          <path d="M -80 0 L -70 -230 Q 0 -260 70 -230 L 80 0 Z" fill={shirt} />
-          <path d="M 30 -40 l 20 30 l -10 6 l 16 30" stroke="#b8ad97" strokeWidth={4} fill="none" />
-          <g transform={`translate(-70 -215) rotate(${12})`}>
-            <rect x={-22} y={0} width={36} height={190} rx={16} fill={shirt} />
-            <circle cx={-4} cy={196} r={20} fill={SKIN} />
-          </g>
-          <g transform={`translate(70 -215) rotate(${armR})`}>
-            <rect x={-14} y={0} width={36} height={190} rx={16} fill={shirt} />
-            <circle cx={4} cy={196} r={20} fill={SKIN} />
-          </g>
-          <g transform="translate(0 -330) scale(0.26)">
-            <FaceRig e={e} blinkSeed={seed} dirt={false} />
-          </g>
-        </g>
-      </g>
-      {shade > 0 && <rect x={-200} y={-700} width={400} height={760} fill="#000" opacity={0} />}
-    </g>
-  );
-};

@@ -13,3 +13,5 @@ export const wordAt = (i: number, word: string, nth = 0): number => {
 // LOCAL frame (relative to a Sequence starting at global frame `from`) of a word
 export const lf = (from: number, i: number, word: string, nth = 0) => f(wordAt(i, word, nth)) - from;
 export const lineStartFrame = (i: number) => (i === 0 ? 0 : f(VO[i].start - 0.15));
+// VO line index per beat (must match shorts/short-13-stranded/beats.json order)
+export const L = { storm: 0, wave: 1, black: 2, wake: 3, panic: 4, threes: 5, shelter: 6, sea: 7, water: 8, signal: 9, calm: 10, twist: 11, smoke: 12, choice: 13 } as const;

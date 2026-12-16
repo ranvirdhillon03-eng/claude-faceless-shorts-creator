@@ -5,312 +5,376 @@
  "render": {
   "preview": "remotion/out/Short13Stranded-voiced.mp4",
   "out": "shorts/short-13-stranded/output/short-13-sfx.mp4",
-  "end_s": 139.5,
+  "end_s": 155.5,
   "duck": true
  },
  "events": [
   {
    "at_s": 0,
    "sfx_id": "wind-soft",
-   "gain_db": -9,
-   "cue": "hook ambience \u2014 you wake on the beach"
+   "gain_db": -6,
+   "cue": "storm wind bed"
   },
   {
-   "at_s": 1.17,
-   "sfx_id": "whoosh-reverse",
-   "gain_db": -12,
-   "cue": "eyes open",
-   "optional": true
-  },
-  {
-   "at_s": 8.12,
+   "at_s": 3.64,
    "sfx_id": "impact-deep-soft",
-   "gain_db": -5,
-   "cue": "'nobody knows where you are' \u2014 stakes land"
+   "gain_db": -4,
+   "cue": "thunder / lightning flash"
   },
   {
-   "at_s": 10.38,
-   "sfx_id": "whoosh-soft",
-   "gain_db": -13,
-   "cue": "scene change into beat 2",
-   "optional": true
+   "at_s": 4.54,
+   "sfx_id": "riser-soft",
+   "gain_db": -6,
+   "cue": "the wave rises"
   },
   {
-   "at_s": 13.99,
-   "sfx_id": "glitch-zap",
-   "gain_db": -15,
-   "cue": "panic spike",
-   "optional": true
-  },
-  {
-   "at_s": 17.09,
-   "sfx_id": "pop-reveal",
+   "at_s": 4.79,
+   "sfx_id": "impact-deep-soft",
    "gain_db": -8,
-   "cue": "question card 'Does that make sense?'"
+   "cue": "second lightning flash"
   },
   {
-   "at_s": 24.48,
-   "sfx_id": "warm-shimmer",
-   "gain_db": -14,
-   "cue": "calm breath",
-   "optional": true
+   "at_s": 7.03,
+   "sfx_id": "whoosh-wind",
+   "gain_db": -4,
+   "cue": "'a wave' \u2014 wall of water"
   },
   {
-   "at_s": 25.43,
-   "sfx_id": "whoosh-soft",
-   "gain_db": -13,
-   "cue": "scene change into beat 3",
-   "optional": true
+   "at_s": 9.51,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -1,
+   "cue": "wave hits the boat (white-out)"
   },
   {
-   "at_s": 29.62,
-   "sfx_id": "stamp-hit",
-   "gain_db": -10,
-   "cue": "rule-of-threes chip 'hours'"
+   "at_s": 9.56,
+   "sfx_id": "whoosh-reverse",
+   "gain_db": -8,
+   "cue": "pulled under"
   },
   {
-   "at_s": 31.66,
-   "sfx_id": "stamp-hit",
-   "gain_db": -10,
-   "cue": "rule-of-threes chip 'days'"
+   "at_s": 12.26,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "blackout \u2014 HUD glitch"
   },
   {
-   "at_s": 33.59,
-   "sfx_id": "stamp-hit",
-   "gain_db": -10,
-   "cue": "rule-of-threes chip 'weeks'"
+   "at_s": 13.54,
+   "sfx_id": "stream-soft",
+   "gain_db": -12,
+   "cue": "gentle surf \u2014 waking up"
   },
   {
-   "at_s": 37.92,
-   "sfx_id": "impact-soft",
-   "gain_db": -7,
-   "cue": "'Not food' \u2014 SHELTER FIRST"
-  },
-  {
-   "at_s": 39.06,
+   "at_s": 13.59,
    "sfx_id": "whoosh-soft",
    "gain_db": -13,
    "cue": "scene change into beat 4",
    "optional": true
   },
   {
-   "at_s": 41.15,
-   "sfx_id": "pop-reveal",
+   "at_s": 25.03,
+   "sfx_id": "impact-soft",
    "gain_db": -9,
-   "cue": "shelter step 'branch'"
+   "cue": "'completely alone'"
   },
   {
-   "at_s": 41.2,
-   "sfx_id": "knock-solid",
-   "gain_db": -14,
-   "cue": "branch thunk",
-   "optional": true
-  },
-  {
-   "at_s": 43.11,
-   "sfx_id": "pop-reveal",
-   "gain_db": -9,
-   "cue": "shelter step 'sticks'"
-  },
-  {
-   "at_s": 45.9,
-   "sfx_id": "pop-reveal",
-   "gain_db": -9,
-   "cue": "shelter step 'leaves'"
-  },
-  {
-   "at_s": 48.96,
-   "sfx_id": "pop-reveal",
-   "gain_db": -9,
-   "cue": "shelter step 'ground'"
-  },
-  {
-   "at_s": 52.04,
+   "at_s": 25.9,
    "sfx_id": "whoosh-soft",
    "gain_db": -13,
    "cue": "scene change into beat 5",
    "optional": true
   },
   {
-   "at_s": 56.35,
+   "at_s": 29.46,
+   "sfx_id": "glitch-zap",
+   "gain_db": -15,
+   "cue": "panic spike",
+   "optional": true
+  },
+  {
+   "at_s": 32.47,
    "sfx_id": "pop-reveal",
    "gain_db": -8,
-   "cue": "question 'Would you drink it?'"
+   "cue": "THINK card"
   },
   {
-   "at_s": 60.33,
-   "sfx_id": "stamp-hit",
-   "gain_db": -4,
-   "cue": "NO SEAWATER stamp"
+   "at_s": 39.72,
+   "sfx_id": "warm-shimmer",
+   "gain_db": -14,
+   "cue": "calm breath",
+   "optional": true
   },
   {
-   "at_s": 65.52,
+   "at_s": 40.68,
    "sfx_id": "whoosh-soft",
    "gain_db": -13,
    "cue": "scene change into beat 6",
    "optional": true
   },
   {
-   "at_s": 65.87,
-   "sfx_id": "stream-soft",
-   "gain_db": -13,
-   "cue": "rain ambience",
-   "optional": true
+   "at_s": 44.82,
+   "sfx_id": "stamp-hit",
+   "gain_db": -10,
+   "cue": "rule-of-threes 'hours'"
   },
   {
-   "at_s": 66.32,
-   "sfx_id": "pop-reveal",
-   "gain_db": -9,
-   "cue": "step: leaf funnel"
+   "at_s": 46.85,
+   "sfx_id": "stamp-hit",
+   "gain_db": -10,
+   "cue": "rule-of-threes 'days'"
   },
   {
-   "at_s": 73.12,
-   "sfx_id": "pop-reveal",
-   "gain_db": -9,
-   "cue": "step: hit the seam"
+   "at_s": 48.75,
+   "sfx_id": "stamp-hit",
+   "gain_db": -10,
+   "cue": "rule-of-threes 'weeks'"
   },
   {
-   "at_s": 73.32,
-   "sfx_id": "knock-solid",
-   "gain_db": -8,
-   "cue": "stone strike 1"
+   "at_s": 52.96,
+   "sfx_id": "chime-reward",
+   "gain_db": -10,
+   "cue": "objective: build a shelter"
   },
   {
-   "at_s": 73.92,
-   "sfx_id": "knock-solid",
-   "gain_db": -8,
-   "cue": "stone strike 2"
-  },
-  {
-   "at_s": 74.52,
-   "sfx_id": "knock-solid",
-   "gain_db": -8,
-   "cue": "stone strike 3"
-  },
-  {
-   "at_s": 75.61,
-   "sfx_id": "trap-snap",
-   "gain_db": -8,
-   "cue": "coconut cracks"
-  },
-  {
-   "at_s": 78.49,
+   "at_s": 54.1,
    "sfx_id": "whoosh-soft",
    "gain_db": -13,
    "cue": "scene change into beat 7",
    "optional": true
   },
   {
-   "at_s": 82.97,
+   "at_s": 56.17,
    "sfx_id": "pop-reveal",
    "gain_db": -9,
-   "cue": "step: 3 fires"
+   "cue": "shelter step 'branch'"
   },
   {
-   "at_s": 87.5,
-   "sfx_id": "whoosh-wind",
-   "gain_db": -10,
-   "cue": "white smoke rises"
+   "at_s": 56.22,
+   "sfx_id": "knock-solid",
+   "gain_db": -12,
+   "cue": "branch thunk"
   },
   {
-   "at_s": 92.37,
+   "at_s": 58.11,
+   "sfx_id": "pop-reveal",
+   "gain_db": -9,
+   "cue": "shelter step 'sticks'"
+  },
+  {
+   "at_s": 60.89,
+   "sfx_id": "pop-reveal",
+   "gain_db": -9,
+   "cue": "shelter step 'leaves'"
+  },
+  {
+   "at_s": 63.9,
+   "sfx_id": "pop-reveal",
+   "gain_db": -9,
+   "cue": "shelter step 'ground'"
+  },
+  {
+   "at_s": 64.25,
+   "sfx_id": "chime-reward",
+   "gain_db": -6,
+   "cue": "OBJECTIVE COMPLETE: shelter"
+  },
+  {
+   "at_s": 66.94,
    "sfx_id": "whoosh-soft",
    "gain_db": -13,
    "cue": "scene change into beat 8",
    "optional": true
   },
   {
-   "at_s": 92.72,
-   "sfx_id": "wind-soft",
+   "at_s": 67.95,
+   "sfx_id": "scan-hum",
    "gain_db": -13,
-   "cue": "day 3 calm",
+   "cue": "THIRST CRITICAL warning",
    "optional": true
   },
   {
-   "at_s": 100.31,
-   "sfx_id": "warm-shimmer",
-   "gain_db": -10,
-   "cue": "'maybe I'll make it' \u2014 hope"
+   "at_s": 71.17,
+   "sfx_id": "pop-reveal",
+   "gain_db": -8,
+   "cue": "THINK: would you drink it?"
   },
   {
-   "at_s": 101.39,
-   "sfx_id": "riser-soft",
-   "gain_db": -7,
-   "cue": "tension into the twist"
+   "at_s": 75.02,
+   "sfx_id": "stamp-hit",
+   "gain_db": -4,
+   "cue": "NO SEAWATER stamp"
   },
   {
-   "at_s": 102.44,
+   "at_s": 80.12,
    "sfx_id": "whoosh-soft",
    "gain_db": -13,
    "cue": "scene change into beat 9",
    "optional": true
   },
   {
-   "at_s": 104.81,
-   "sfx_id": "impact-soft",
-   "gain_db": -9,
-   "cue": "footprints revealed"
-  },
-  {
-   "at_s": 111.01,
-   "sfx_id": "impact-deep-soft",
-   "gain_db": -2,
-   "cue": "TWIST 'not yours' (red flash, shocked face)"
-  },
-  {
-   "at_s": 111.01,
-   "sfx_id": "glitch-zap",
-   "gain_db": -14,
-   "cue": "twist layer b",
+   "at_s": 80.47,
+   "sfx_id": "stream-soft",
+   "gain_db": -13,
+   "cue": "rain ambience",
    "optional": true
   },
   {
-   "at_s": 111.82,
+   "at_s": 84.05,
+   "sfx_id": "sparkle-soft",
+   "gain_db": -9,
+   "cue": "+ RAIN WATER pickup"
+  },
+  {
+   "at_s": 87.66,
+   "sfx_id": "pop-reveal",
+   "gain_db": -9,
+   "cue": "step: hit the seam"
+  },
+  {
+   "at_s": 87.91,
+   "sfx_id": "knock-solid",
+   "gain_db": -8,
+   "cue": "stone strike 1"
+  },
+  {
+   "at_s": 88.51,
+   "sfx_id": "knock-solid",
+   "gain_db": -8,
+   "cue": "stone strike 2"
+  },
+  {
+   "at_s": 89.11,
+   "sfx_id": "knock-solid",
+   "gain_db": -8,
+   "cue": "stone strike 3"
+  },
+  {
+   "at_s": 90.14,
+   "sfx_id": "trap-snap",
+   "gain_db": -8,
+   "cue": "coconut cracks"
+  },
+  {
+   "at_s": 90.39,
+   "sfx_id": "chime-reward",
+   "gain_db": -7,
+   "cue": "+ COCONUT / objective complete"
+  },
+  {
+   "at_s": 92.92,
    "sfx_id": "whoosh-soft",
    "gain_db": -13,
    "cue": "scene change into beat 10",
    "optional": true
   },
   {
-   "at_s": 112.17,
-   "sfx_id": "scan-hum",
-   "gain_db": -15,
-   "cue": "ominous drone under the smoke",
-   "optional": true
+   "at_s": 97.36,
+   "sfx_id": "pop-reveal",
+   "gain_db": -9,
+   "cue": "step: 3 fires"
   },
   {
-   "at_s": 118.28,
-   "sfx_id": "impact-soft",
-   "gain_db": -8,
-   "cue": "'smoke you never lit'"
+   "at_s": 97.61,
+   "sfx_id": "sparkle-soft",
+   "gain_db": -10,
+   "cue": "+ SIGNAL FIRES"
   },
   {
-   "at_s": 119.52,
+   "at_s": 101.85,
+   "sfx_id": "whoosh-wind",
+   "gain_db": -10,
+   "cue": "white smoke rises"
+  },
+  {
+   "at_s": 106.61,
    "sfx_id": "whoosh-soft",
    "gain_db": -13,
    "cue": "scene change into beat 11",
    "optional": true
   },
   {
-   "at_s": 122.72,
-   "sfx_id": "pop-reveal",
-   "gain_db": -6,
-   "cue": "card A"
+   "at_s": 114.39,
+   "sfx_id": "warm-shimmer",
+   "gain_db": -10,
+   "cue": "'maybe I'll make it'"
   },
   {
-   "at_s": 129.94,
-   "sfx_id": "pop-reveal",
-   "gain_db": -6,
-   "cue": "card B"
+   "at_s": 115.47,
+   "sfx_id": "riser-soft",
+   "gain_db": -7,
+   "cue": "tension into the twist"
   },
   {
-   "at_s": 133.26,
+   "at_s": 116.52,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -13,
+   "cue": "scene change into beat 12",
+   "optional": true
+  },
+  {
+   "at_s": 118.83,
+   "sfx_id": "impact-soft",
+   "gain_db": -9,
+   "cue": "footprints revealed"
+  },
+  {
+   "at_s": 127.05,
+   "sfx_id": "impact-deep-soft",
+   "gain_db": -2,
+   "cue": "TWIST 'not yours' + red flash"
+  },
+  {
+   "at_s": 127.05,
+   "sfx_id": "glitch-zap",
+   "gain_db": -12,
+   "cue": "HUD glitch / YOU ARE NOT ALONE"
+  },
+  {
+   "at_s": 127.93,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -13,
+   "cue": "scene change into beat 13",
+   "optional": true
+  },
+  {
+   "at_s": 128.28,
+   "sfx_id": "scan-hum",
+   "gain_db": -15,
+   "cue": "ominous drone",
+   "optional": true
+  },
+  {
+   "at_s": 134.27,
+   "sfx_id": "impact-soft",
+   "gain_db": -8,
+   "cue": "'smoke you never lit'"
+  },
+  {
+   "at_s": 135.5,
+   "sfx_id": "whoosh-soft",
+   "gain_db": -13,
+   "cue": "scene change into beat 14",
+   "optional": true
+  },
+  {
+   "at_s": 138.64,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -6,
+   "cue": "CHOOSE YOUR PATH \u2014 A"
+  },
+  {
+   "at_s": 145.7,
+   "sfx_id": "ui-toggle-on",
+   "gain_db": -6,
+   "cue": "B"
+  },
+  {
+   "at_s": 148.94,
    "sfx_id": "riser-soft",
    "gain_db": -8,
    "cue": "cliffhanger build"
   },
   {
-   "at_s": 134.11,
+   "at_s": 149.79,
    "sfx_id": "impact-deep-soft",
    "gain_db": -3,
    "cue": "WHAT WOULD YOU DO?"
